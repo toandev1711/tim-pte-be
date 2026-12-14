@@ -1,0 +1,2083 @@
+{
+ "sanitize": [
+  {
+   "input": "<p>Repeat Sentence được tính điểm cho cả Speaking và Listening, nên mỗi câu nói trọn vẹn là điểm cộng cho hai kỹ năng cùng lúc.</p><p>Bài viết tổng hợp cách luyện mà giáo viên TIM áp dụng cho học viên ở mọi Target.</p><h2>Vì sao Repeat Sentence quan trọng</h2><p>Mỗi câu chỉ dài 3–9 giây nhưng xuất hiện 10–12 lần trong bài thi. Máy chấm đánh giá nội dung, phát âm và độ trôi chảy.</p><h2>Chia câu theo cụm nghĩa</h2><p>Thay vì cố nhớ từng từ, hãy nghe theo cụm: chủ ngữ, động từ, phần bổ nghĩa. Ba cụm là đủ để nói lại phần lớn câu.</p><ul><li><p>Nghe cụm đầu và cụm cuối thật rõ</p></li><li><p>Ghép phần giữa bằng từ khoá</p></li><li><p>Nói ngay sau tiếng bíp, không ngập ngừng</p></li></ul><h2>Những lỗi khiến máy chấm trừ điểm Fluency</h2><p>Dừng giữa chừng để nhớ từ, lặp lại từ hoặc sửa câu làm điểm Oral Fluency giảm rõ rệt. Nói tiếp dù thiếu vài từ vẫn tốt hơn dừng lại.</p><aside><h2>Mẹo từ giáo viên TIM</h2><p>Ghi âm 10 câu mỗi ngày và nghe lại: chỉ cần sửa nhịp nói, điểm Fluency sẽ tăng trước điểm Content.</p></aside>",
+   "output": "<p>Repeat Sentence được tính điểm cho cả Speaking và Listening, nên mỗi câu nói trọn vẹn là điểm cộng cho hai kỹ năng cùng lúc.</p><p>Bài viết tổng hợp cách luyện mà giáo viên TIM áp dụng cho học viên ở mọi Target.</p><h2>Vì sao Repeat Sentence quan trọng</h2><p>Mỗi câu chỉ dài 3–9 giây nhưng xuất hiện 10–12 lần trong bài thi. Máy chấm đánh giá nội dung, phát âm và độ trôi chảy.</p><h2>Chia câu theo cụm nghĩa</h2><p>Thay vì cố nhớ từng từ, hãy nghe theo cụm: chủ ngữ, động từ, phần bổ nghĩa. Ba cụm là đủ để nói lại phần lớn câu.</p><ul><li><p>Nghe cụm đầu và cụm cuối thật rõ</p></li><li><p>Ghép phần giữa bằng từ khoá</p></li><li><p>Nói ngay sau tiếng bíp, không ngập ngừng</p></li></ul><h2>Những lỗi khiến máy chấm trừ điểm Fluency</h2><p>Dừng giữa chừng để nhớ từ, lặp lại từ hoặc sửa câu làm điểm Oral Fluency giảm rõ rệt. Nói tiếp dù thiếu vài từ vẫn tốt hơn dừng lại.</p><aside><h2>Mẹo từ giáo viên TIM</h2><p>Ghi âm 10 câu mỗi ngày và nghe lại: chỉ cần sửa nhịp nói, điểm Fluency sẽ tăng trước điểm Content.</p></aside>"
+  },
+  {
+   "input": "<p>Từ giấy tờ, giờ có mặt đến cách làm quen với micro và tai nghe khi thi.</p><h2>Giấy tờ và giờ có mặt</h2><p>Mang hộ chiếu còn hạn, trùng tên với tài khoản đăng ký. Có mặt trước giờ thi 30 phút để làm thủ tục và chụp ảnh.</p><h2>Làm quen với micro và tai nghe</h2><p>Trong phần kiểm tra thiết bị, hãy chỉnh micro cách miệng khoảng hai ngón tay và nói thử với âm lượng bình thường.</p><h2>Giữ nhịp trong suốt bài thi</h2><ul><li><p>Không dừng quá lâu ở một câu khó</p></li><li><p>Theo dõi đồng hồ ở góc màn hình</p></li><li><p>Uống nước và nghỉ ngắn ở phần nghỉ tuỳ chọn</p></li></ul>",
+   "output": "<p>Từ giấy tờ, giờ có mặt đến cách làm quen với micro và tai nghe khi thi.</p><h2>Giấy tờ và giờ có mặt</h2><p>Mang hộ chiếu còn hạn, trùng tên với tài khoản đăng ký. Có mặt trước giờ thi 30 phút để làm thủ tục và chụp ảnh.</p><h2>Làm quen với micro và tai nghe</h2><p>Trong phần kiểm tra thiết bị, hãy chỉnh micro cách miệng khoảng hai ngón tay và nói thử với âm lượng bình thường.</p><h2>Giữ nhịp trong suốt bài thi</h2><ul><li><p>Không dừng quá lâu ở một câu khó</p></li><li><p>Theo dõi đồng hồ ở góc màn hình</p></li><li><p>Uống nước và nghỉ ngắn ở phần nghỉ tuỳ chọn</p></li></ul>"
+  },
+  {
+   "input": "<p>Luyện đề không chữa, học mẹo thay vì rèn kỹ năng và cách sửa từng lỗi.</p><h2>Luyện đề nhưng không chữa</h2><p>Làm nhiều đề mà không xem lại lỗi khiến bạn lặp lại đúng những sai sót cũ. Mỗi đề cần ít nhất 30 phút chữa.</p><h2>Học mẹo thay vì rèn kỹ năng</h2><p>Mẹo giúp xử lý nhanh một số câu, nhưng điểm ổn định đến từ vốn từ, ngữ pháp và khả năng nghe hiểu.</p><h2>Cách sửa từng lỗi</h2><ul><li><p>Ghi lỗi vào sổ theo dạng bài</p></li><li><p>Ôn lại sổ lỗi trước mỗi buổi luyện</p></li><li><p>Thi thử định kỳ để đo tiến bộ</p></li></ul>",
+   "output": "<p>Luyện đề không chữa, học mẹo thay vì rèn kỹ năng và cách sửa từng lỗi.</p><h2>Luyện đề nhưng không chữa</h2><p>Làm nhiều đề mà không xem lại lỗi khiến bạn lặp lại đúng những sai sót cũ. Mỗi đề cần ít nhất 30 phút chữa.</p><h2>Học mẹo thay vì rèn kỹ năng</h2><p>Mẹo giúp xử lý nhanh một số câu, nhưng điểm ổn định đến từ vốn từ, ngữ pháp và khả năng nghe hiểu.</p><h2>Cách sửa từng lỗi</h2><ul><li><p>Ghi lỗi vào sổ theo dạng bài</p></li><li><p>Ôn lại sổ lỗi trước mỗi buổi luyện</p></li><li><p>Thi thử định kỳ để đo tiến bộ</p></li></ul>"
+  },
+  {
+   "input": "<p>Nắm cấu trúc bài, cách mô tả xu hướng và những lỗi cần tránh.</p><h2>Cấu trúc một bài hoàn chỉnh</h2><p>Một bài gồm mở bài diễn đạt lại đề, đoạn tổng quan nêu xu hướng chính và hai đoạn thân bài mô tả số liệu.</p><h2>Mô tả xu hướng</h2><p>Dùng các cụm như rise sharply, remain stable, fluctuate để mô tả thay đổi; luôn kèm số liệu cụ thể.</p><h2>Lỗi cần tránh</h2><ul><li><p>Đưa ý kiến cá nhân vào bài</p></li><li><p>Liệt kê toàn bộ số liệu mà không so sánh</p></li><li><p>Thiếu đoạn tổng quan</p></li></ul>",
+   "output": "<p>Nắm cấu trúc bài, cách mô tả xu hướng và những lỗi cần tránh.</p><h2>Cấu trúc một bài hoàn chỉnh</h2><p>Một bài gồm mở bài diễn đạt lại đề, đoạn tổng quan nêu xu hướng chính và hai đoạn thân bài mô tả số liệu.</p><h2>Mô tả xu hướng</h2><p>Dùng các cụm như rise sharply, remain stable, fluctuate để mô tả thay đổi; luôn kèm số liệu cụ thể.</p><h2>Lỗi cần tránh</h2><ul><li><p>Đưa ý kiến cá nhân vào bài</p></li><li><p>Liệt kê toàn bộ số liệu mà không so sánh</p></li><li><p>Thiếu đoạn tổng quan</p></li></ul>"
+  },
+  {
+   "input": "<p>Thay phiên bấm giờ, ghi âm và góp ý cho nhau về phát âm, nhịp nói.</p><h2>Chia vai rõ ràng</h2><p>Một người làm thí sinh, một người bấm giờ và ghi chú lỗi. Đổi vai sau mỗi dạng bài.</p><h2>Ghi âm và nghe lại</h2><p>Nghe lại bản ghi giúp cả hai nhận ra những chỗ ngập ngừng mà khi nói không để ý.</p><h2>Góp ý theo tiêu chí chấm</h2><ul><li><p>Nội dung có đủ ý chính không</p></li><li><p>Phát âm có rõ âm cuối không</p></li><li><p>Nhịp nói có đều không</p></li></ul>",
+   "output": "<p>Thay phiên bấm giờ, ghi âm và góp ý cho nhau về phát âm, nhịp nói.</p><h2>Chia vai rõ ràng</h2><p>Một người làm thí sinh, một người bấm giờ và ghi chú lỗi. Đổi vai sau mỗi dạng bài.</p><h2>Ghi âm và nghe lại</h2><p>Nghe lại bản ghi giúp cả hai nhận ra những chỗ ngập ngừng mà khi nói không để ý.</p><h2>Góp ý theo tiêu chí chấm</h2><ul><li><p>Nội dung có đủ ý chính không</p></li><li><p>Phát âm có rõ âm cuối không</p></li><li><p>Nhịp nói có đều không</p></li></ul>"
+  },
+  {
+   "input": "<p>Hiểu điểm tổng và điểm từng kỹ năng để biết nên tập trung cải thiện phần nào.</p><h2>Điểm tổng và điểm kỹ năng</h2><p>Bảng điểm có điểm tổng (Overall) và bốn điểm kỹ năng giao tiếp: Listening, Reading, Speaking, Writing.</p><h2>Vì sao điểm tổng không bằng trung bình</h2><p>Nhiều dạng câu hỏi được tính cho hai kỹ năng, nên điểm tổng được tính từ toàn bộ câu trả lời chứ không lấy trung bình bốn kỹ năng.</p><h2>Dùng bảng điểm để lên kế hoạch</h2><p>So sánh từng kỹ năng với yêu cầu hồ sơ để biết phần nào cần ưu tiên trong lần thi tiếp theo.</p>",
+   "output": "<p>Hiểu điểm tổng và điểm từng kỹ năng để biết nên tập trung cải thiện phần nào.</p><h2>Điểm tổng và điểm kỹ năng</h2><p>Bảng điểm có điểm tổng (Overall) và bốn điểm kỹ năng giao tiếp: Listening, Reading, Speaking, Writing.</p><h2>Vì sao điểm tổng không bằng trung bình</h2><p>Nhiều dạng câu hỏi được tính cho hai kỹ năng, nên điểm tổng được tính từ toàn bộ câu trả lời chứ không lấy trung bình bốn kỹ năng.</p><h2>Dùng bảng điểm để lên kế hoạch</h2><p>So sánh từng kỹ năng với yêu cầu hồ sơ để biết phần nào cần ưu tiên trong lần thi tiếp theo.</p>"
+  },
+  {
+   "input": "<p>Cần chứng chỉ tiếng Anh để định cư, Huyền Chinh nhận thấy mình bị mất gốc nhưng vẫn kịp về đích nhờ lộ trình đúng trọng tâm.</p><h2>Xuất phát điểm</h2><p>Huyền Chinh bắt đầu với vốn ngữ pháp rời rạc và gần như chưa luyện nói tiếng Anh sau nhiều năm đi làm.</p><h2>Lộ trình một tháng</h2><p>Hai tuần đầu tập trung vào phát âm và các dạng bài nhiều điểm; hai tuần sau luyện đề và chữa lỗi cùng giáo viên.</p><h2>Kết quả</h2><p>Bạn đạt Target ngay lần thi đầu tiên và kịp nộp hồ sơ định cư theo đúng kế hoạch.</p>",
+   "output": "<p>Cần chứng chỉ tiếng Anh để định cư, Huyền Chinh nhận thấy mình bị mất gốc nhưng vẫn kịp về đích nhờ lộ trình đúng trọng tâm.</p><h2>Xuất phát điểm</h2><p>Huyền Chinh bắt đầu với vốn ngữ pháp rời rạc và gần như chưa luyện nói tiếng Anh sau nhiều năm đi làm.</p><h2>Lộ trình một tháng</h2><p>Hai tuần đầu tập trung vào phát âm và các dạng bài nhiều điểm; hai tuần sau luyện đề và chữa lỗi cùng giáo viên.</p><h2>Kết quả</h2><p>Bạn đạt Target ngay lần thi đầu tiên và kịp nộp hồ sơ định cư theo đúng kế hoạch.</p>"
+  },
+  {
+   "input": "<p>Đậu Ballot 462, Tường Ni chỉ có 28 ngày gấp rút để hoàn thiện hồ sơ.</p><h2>28 ngày để có chứng chỉ</h2><p>Sau khi đậu Ballot, Tường Ni cần chứng chỉ tiếng Anh trước hạn nộp hồ sơ chưa đầy một tháng.</p><h2>Ưu tiên đúng phần</h2><p>Giáo viên giúp bạn ưu tiên các dạng bài Writing và Speaking có trọng số cao để tăng điểm nhanh nhất.</p><h2>Về đích</h2><p>Tường Ni đạt mức điểm yêu cầu và hoàn thiện hồ sơ trước hạn ba ngày.</p>",
+   "output": "<p>Đậu Ballot 462, Tường Ni chỉ có 28 ngày gấp rút để hoàn thiện hồ sơ.</p><h2>28 ngày để có chứng chỉ</h2><p>Sau khi đậu Ballot, Tường Ni cần chứng chỉ tiếng Anh trước hạn nộp hồ sơ chưa đầy một tháng.</p><h2>Ưu tiên đúng phần</h2><p>Giáo viên giúp bạn ưu tiên các dạng bài Writing và Speaking có trọng số cao để tăng điểm nhanh nhất.</p><h2>Về đích</h2><p>Tường Ni đạt mức điểm yêu cầu và hoàn thiện hồ sơ trước hạn ba ngày.</p>"
+  },
+  {
+   "input": "<p>Đọc theo cụm, giữ nhịp đều và không quay lại sửa từ để máy chấm đánh giá cao độ trôi chảy.</p><h2>Đọc lướt trong 30–40 giây chuẩn bị</h2><p>Dùng thời gian chuẩn bị để đánh dấu chỗ ngắt và đọc thầm những từ khó.</p><h2>Giữ nhịp đều</h2><p>Đọc với tốc độ nói chuyện bình thường; nhanh quá dễ nuốt âm cuối, chậm quá bị tính là ngập ngừng.</p><h2>Lỗi thường gặp</h2><p>Đọc ngắt quãng từng từ và ngập ngừng khi gặp từ dài là hai lỗi khiến điểm Oral Fluency thấp.</p>",
+   "output": "<p>Đọc theo cụm, giữ nhịp đều và không quay lại sửa từ để máy chấm đánh giá cao độ trôi chảy.</p><h2>Đọc lướt trong 30–40 giây chuẩn bị</h2><p>Dùng thời gian chuẩn bị để đánh dấu chỗ ngắt và đọc thầm những từ khó.</p><h2>Giữ nhịp đều</h2><p>Đọc với tốc độ nói chuyện bình thường; nhanh quá dễ nuốt âm cuối, chậm quá bị tính là ngập ngừng.</p><h2>Lỗi thường gặp</h2><p>Đọc ngắt quãng từng từ và ngập ngừng khi gặp từ dài là hai lỗi khiến điểm Oral Fluency thấp.</p>"
+  },
+  {
+   "input": "<p>Một khung trả lời cố định giúp bạn nói trôi chảy với biểu đồ cột, đường, tròn hay bản đồ.</p><h2>Khung trả lời bốn câu</h2><ul><li><p>Giới thiệu biểu đồ</p></li><li><p>Nêu điểm cao nhất</p></li><li><p>Nêu điểm thấp nhất</p></li><li><p>Kết luận xu hướng</p></li></ul><h2>Luyện với nhiều dạng hình</h2><p>Áp dụng cùng một khung cho mọi dạng hình giúp bạn không bị bất ngờ trong phòng thi.</p>",
+   "output": "<p>Một khung trả lời cố định giúp bạn nói trôi chảy với biểu đồ cột, đường, tròn hay bản đồ.</p><h2>Khung trả lời bốn câu</h2><ul><li><p>Giới thiệu biểu đồ</p></li><li><p>Nêu điểm cao nhất</p></li><li><p>Nêu điểm thấp nhất</p></li><li><p>Kết luận xu hướng</p></li></ul><h2>Luyện với nhiều dạng hình</h2><p>Áp dụng cùng một khung cho mọi dạng hình giúp bạn không bị bất ngờ trong phòng thi.</p>"
+  },
+  {
+   "input": "<p>Chọn ý chính, nối bằng liên từ và kiểm tra ngữ pháp để giữ trọn điểm Form.</p><h2>Tìm ý chính</h2><p>Đọc đoạn văn và gạch chân câu chủ đề cùng hai ý hỗ trợ quan trọng nhất.</p><h2>Viết một câu duy nhất</h2><p>Nối các ý bằng and, while, which để tạo một câu dài 25–50 từ, kết thúc bằng một dấu chấm.</p>",
+   "output": "<p>Chọn ý chính, nối bằng liên từ và kiểm tra ngữ pháp để giữ trọn điểm Form.</p><h2>Tìm ý chính</h2><p>Đọc đoạn văn và gạch chân câu chủ đề cùng hai ý hỗ trợ quan trọng nhất.</p><h2>Viết một câu duy nhất</h2><p>Nối các ý bằng and, while, which để tạo một câu dài 25–50 từ, kết thúc bằng một dấu chấm.</p>"
+  },
+  {
+   "input": "<p>Nắm các cụm từ đi kèm thường gặp để chọn đáp án nhanh và chính xác hơn.</p><h2>Vì sao collocation quan trọng</h2><p>Nhiều đáp án đều đúng nghĩa nhưng chỉ một từ đi kèm tự nhiên với từ đứng trước hoặc sau chỗ trống.</p><h2>Cách học mỗi ngày</h2><ul><li><p>Ghi lại cụm từ gặp trong đề</p></li><li><p>Ôn bằng thẻ ghi nhớ</p></li><li><p>Đặt câu với mỗi cụm mới</p></li></ul>",
+   "output": "<p>Nắm các cụm từ đi kèm thường gặp để chọn đáp án nhanh và chính xác hơn.</p><h2>Vì sao collocation quan trọng</h2><p>Nhiều đáp án đều đúng nghĩa nhưng chỉ một từ đi kèm tự nhiên với từ đứng trước hoặc sau chỗ trống.</p><h2>Cách học mỗi ngày</h2><ul><li><p>Ghi lại cụm từ gặp trong đề</p></li><li><p>Ôn bằng thẻ ghi nhớ</p></li><li><p>Đặt câu với mỗi cụm mới</p></li></ul>"
+  },
+  {
+   "input": "<p>Dạng bài nhiều điểm nhất phần Listening, cải thiện rõ rệt chỉ với 15 phút luyện mỗi ngày.</p><h2>Nghe theo cụm</h2><p>Ghi chữ cái đầu của mỗi từ khi nghe, sau đó viết lại câu hoàn chỉnh.</p><h2>Kiểm tra chính tả</h2><p>Mỗi từ đúng được một điểm, nên lỗi chính tả hay thiếu số nhiều đều làm mất điểm.</p>",
+   "output": "<p>Dạng bài nhiều điểm nhất phần Listening, cải thiện rõ rệt chỉ với 15 phút luyện mỗi ngày.</p><h2>Nghe theo cụm</h2><p>Ghi chữ cái đầu của mỗi từ khi nghe, sau đó viết lại câu hoàn chỉnh.</p><h2>Kiểm tra chính tả</h2><p>Mỗi từ đúng được một điểm, nên lỗi chính tả hay thiếu số nhiều đều làm mất điểm.</p>"
+  },
+  {
+   "input": "<p>Dùng con trỏ đi theo lời đọc để không bỏ sót từ bị thay đổi.</p><h2>Đi theo lời đọc bằng con trỏ</h2><p>Di chuyển con trỏ theo từng từ giúp mắt và tai đồng bộ.</p><h2>Chỉ chọn khi chắc chắn</h2><p>Mỗi lựa chọn sai bị trừ một điểm, vì vậy đừng đánh dấu khi còn phân vân.</p>",
+   "output": "<p>Dùng con trỏ đi theo lời đọc để không bỏ sót từ bị thay đổi.</p><h2>Đi theo lời đọc bằng con trỏ</h2><p>Di chuyển con trỏ theo từng từ giúp mắt và tai đồng bộ.</p><h2>Chỉ chọn khi chắc chắn</h2><p>Mỗi lựa chọn sai bị trừ một điểm, vì vậy đừng đánh dấu khi còn phân vân.</p>"
+  },
+  {
+   "input": "<p>Nhận diện câu chủ đề và đại từ thay thế để sắp xếp đoạn văn đúng thứ tự.</p><h2>Tìm câu mở đầu</h2><p>Câu mở đầu thường giới thiệu chủ đề và không chứa đại từ thay thế như this, they, these.</p><h2>Ghép theo cặp</h2><p>Tìm các cặp câu chắc chắn đi liền nhau trước, rồi ghép thành thứ tự hoàn chỉnh.</p>",
+   "output": "<p>Nhận diện câu chủ đề và đại từ thay thế để sắp xếp đoạn văn đúng thứ tự.</p><h2>Tìm câu mở đầu</h2><p>Câu mở đầu thường giới thiệu chủ đề và không chứa đại từ thay thế như this, they, these.</p><h2>Ghép theo cặp</h2><p>Tìm các cặp câu chắc chắn đi liền nhau trước, rồi ghép thành thứ tự hoàn chỉnh.</p>"
+  },
+  {
+   "input": "<p>Cách tra lệ phí, chọn địa điểm và đặt lịch thi PTE phù hợp với thời hạn nộp hồ sơ du học, làm việc hoặc định cư.</p><p>Nhiều học viên chỉ bắt đầu tìm hiểu lịch thi khi đã gần đến hạn nộp hồ sơ. Lúc đó, lịch trống ở thành phố mình có thể không còn, hoặc khoảng thời gian chờ kết quả không kịp với deadline. Bài viết này tóm tắt những thông tin cần kiểm tra trước khi đăng ký thi PTE tại Việt Nam.</p><h2>Lệ phí thi PTE được xác định thế nào?</h2><p>Lệ phí thi do <strong>Pearson</strong> công bố theo từng quốc gia và có thể thay đổi theo thời điểm. Mức phí áp dụng là mức hiển thị trên tài khoản của bạn tại thời điểm thanh toán, không phải mức trên các bài viết cũ.</p><ul><li><p>PTE Academic và PTE Core có thể có mức phí khác nhau.</p></li><li><p>Đăng ký sát ngày thi có thể bị tính thêm phí đăng ký muộn.</p></li><li><p>Đổi lịch hoặc huỷ lịch áp dụng chính sách hoàn phí theo số ngày còn lại trước buổi thi.</p></li></ul><blockquote><p>Luôn kiểm tra lệ phí và chính sách đổi/huỷ trên trang chính thức của Pearson PTE ngay trước khi thanh toán.</p><p>— Olivia Rhye, Product Designer</p></blockquote><p>Dolor enim eu tortor urna sed duis nulla. Aliquam vestibulum, nulla odio nisl vitae. In aliquet pellentesque aenean hac vestibulum turpis mi bibendum diam. Tempor integer aliquam in vitae malesuada fringilla.</p><p>Elit nisi in eleifend sed nisi. Pulvinar at orci, proin imperdiet commodo consectetur convallis risus. Sed condimentum enim dignissim adipiscing faucibus consequat, urna. Viverra purus et erat auctor aliquam. Risus, volutpat vulputate posuere purus sit congue convallis aliquet. Arcu id augue ut feugiat donec porttitor neque. Mauris, neque ultricies eu vestibulum, bibendum quam lorem id. Dolor lacus, eget nunc lectus in tellus, pharetra, porttitor.</p><p>Ipsum sit mattis nulla quam nulla. Gravida id gravida ac enim mauris id. Non pellentesque congue eget consectetur turpis. Sapien, dictum molestie sem tempor. Diam elit, orci, tincidunt aenean tempus. Quis velit eget ut tortor tellus. Sed vel, congue felis elit erat nam nibh orci.</p><h3>Địa điểm thi tại Việt Nam</h3><p>Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id.</p><p>Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie aliquet sodales id est ac volutpat.</p><h3>Các bước đăng ký thi</h3><p>Sagittis et eu at elementum, quis in. Proin praesent volutpat egestas sociis sit lorem nunc nunc sit. Eget diam curabitur mi ac. Auctor rutrum lacus malesuada massa ornare et. Vulputate consectetur ac ultrices at diam dui eget fringilla tincidunt. Arcu sit dignissim massa erat cursus vulputate gravida id. Sed quis auctor vulputate hac elementum gravida cursus dis.</p><ol><li><p>Lectus id duis vitae porttitor enim gravida morbi.</p></li><li><p>Eu turpis posuere semper feugiat volutpat elit, ultrices suspendisse. Auctor vel in vitae placerat.</p></li><li><p>Suspendisse maecenas ac donec scelerisque diam sed est duis purus.</p></li></ol><p>Lectus leo massa amet posuere. Malesuada mattis non convallis quisque. Libero sit et imperdiet bibendum quisque dictum vestibulum in non. Pretium ultricies tempor non est diam. Enim ut enim amet amet integer cursus. Sit ac commodo pretium sed etiam turpis suspendisse at.</p><p>Tristique odio senectus nam posuere ornare leo metus, ultricies. Blandit duis ultricies vulputate morbi feugiat cras placerat elit. Aliquam tellus lorem sed ac. Montes, sed mattis pellentesque suscipit accumsan. Cursus viverra aenean magna risus elementum faucibus molestie pellentesque. Arcu ultricies sed mauris vestibulum.</p><aside><h2>Tính lịch thi theo hạn nộp hồ sơ</h2><p>Morbi sed imperdiet in ipsum, adipiscing elit dui lectus. Tellus id scelerisque est ultricies ultricies. Duis est sit sed leo nisl, blandit elit sagittis. Quisque tristique consequat quam sed. Nisl at scelerisque amet nulla purus habitasse.</p><p>Nunc sed faucibus bibendum feugiat sed interdum. Ipsum egestas condimentum mi massa. In tincidunt pharetra consectetur sed duis facilisis metus. Etiam egestas in nec sed et. Quis lobortis at sit dictum eget nibh tortor commodo cursus.</p><p>Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum urna nisi aliquet erat dolor enim. Ornare id morbi eget ipsum. Aliquam senectus neque ut id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et, nunc tortor.</p></aside>",
+   "output": "<p>Cách tra lệ phí, chọn địa điểm và đặt lịch thi PTE phù hợp với thời hạn nộp hồ sơ du học, làm việc hoặc định cư.</p><p>Nhiều học viên chỉ bắt đầu tìm hiểu lịch thi khi đã gần đến hạn nộp hồ sơ. Lúc đó, lịch trống ở thành phố mình có thể không còn, hoặc khoảng thời gian chờ kết quả không kịp với deadline. Bài viết này tóm tắt những thông tin cần kiểm tra trước khi đăng ký thi PTE tại Việt Nam.</p><h2>Lệ phí thi PTE được xác định thế nào?</h2><p>Lệ phí thi do <strong>Pearson</strong> công bố theo từng quốc gia và có thể thay đổi theo thời điểm. Mức phí áp dụng là mức hiển thị trên tài khoản của bạn tại thời điểm thanh toán, không phải mức trên các bài viết cũ.</p><ul><li><p>PTE Academic và PTE Core có thể có mức phí khác nhau.</p></li><li><p>Đăng ký sát ngày thi có thể bị tính thêm phí đăng ký muộn.</p></li><li><p>Đổi lịch hoặc huỷ lịch áp dụng chính sách hoàn phí theo số ngày còn lại trước buổi thi.</p></li></ul><blockquote><p>Luôn kiểm tra lệ phí và chính sách đổi/huỷ trên trang chính thức của Pearson PTE ngay trước khi thanh toán.</p><p>— Olivia Rhye, Product Designer</p></blockquote><p>Dolor enim eu tortor urna sed duis nulla. Aliquam vestibulum, nulla odio nisl vitae. In aliquet pellentesque aenean hac vestibulum turpis mi bibendum diam. Tempor integer aliquam in vitae malesuada fringilla.</p><p>Elit nisi in eleifend sed nisi. Pulvinar at orci, proin imperdiet commodo consectetur convallis risus. Sed condimentum enim dignissim adipiscing faucibus consequat, urna. Viverra purus et erat auctor aliquam. Risus, volutpat vulputate posuere purus sit congue convallis aliquet. Arcu id augue ut feugiat donec porttitor neque. Mauris, neque ultricies eu vestibulum, bibendum quam lorem id. Dolor lacus, eget nunc lectus in tellus, pharetra, porttitor.</p><p>Ipsum sit mattis nulla quam nulla. Gravida id gravida ac enim mauris id. Non pellentesque congue eget consectetur turpis. Sapien, dictum molestie sem tempor. Diam elit, orci, tincidunt aenean tempus. Quis velit eget ut tortor tellus. Sed vel, congue felis elit erat nam nibh orci.</p><h3>Địa điểm thi tại Việt Nam</h3><p>Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id.</p><p>Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie aliquet sodales id est ac volutpat.</p><h3>Các bước đăng ký thi</h3><p>Sagittis et eu at elementum, quis in. Proin praesent volutpat egestas sociis sit lorem nunc nunc sit. Eget diam curabitur mi ac. Auctor rutrum lacus malesuada massa ornare et. Vulputate consectetur ac ultrices at diam dui eget fringilla tincidunt. Arcu sit dignissim massa erat cursus vulputate gravida id. Sed quis auctor vulputate hac elementum gravida cursus dis.</p><ol><li><p>Lectus id duis vitae porttitor enim gravida morbi.</p></li><li><p>Eu turpis posuere semper feugiat volutpat elit, ultrices suspendisse. Auctor vel in vitae placerat.</p></li><li><p>Suspendisse maecenas ac donec scelerisque diam sed est duis purus.</p></li></ol><p>Lectus leo massa amet posuere. Malesuada mattis non convallis quisque. Libero sit et imperdiet bibendum quisque dictum vestibulum in non. Pretium ultricies tempor non est diam. Enim ut enim amet amet integer cursus. Sit ac commodo pretium sed etiam turpis suspendisse at.</p><p>Tristique odio senectus nam posuere ornare leo metus, ultricies. Blandit duis ultricies vulputate morbi feugiat cras placerat elit. Aliquam tellus lorem sed ac. Montes, sed mattis pellentesque suscipit accumsan. Cursus viverra aenean magna risus elementum faucibus molestie pellentesque. Arcu ultricies sed mauris vestibulum.</p><aside><h2>Tính lịch thi theo hạn nộp hồ sơ</h2><p>Morbi sed imperdiet in ipsum, adipiscing elit dui lectus. Tellus id scelerisque est ultricies ultricies. Duis est sit sed leo nisl, blandit elit sagittis. Quisque tristique consequat quam sed. Nisl at scelerisque amet nulla purus habitasse.</p><p>Nunc sed faucibus bibendum feugiat sed interdum. Ipsum egestas condimentum mi massa. In tincidunt pharetra consectetur sed duis facilisis metus. Etiam egestas in nec sed et. Quis lobortis at sit dictum eget nibh tortor commodo cursus.</p><p>Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum urna nisi aliquet erat dolor enim. Ornare id morbi eget ipsum. Aliquam senectus neque ut id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et, nunc tortor.</p></aside>"
+  },
+  {
+   "input": "<p>Chứng chỉ tiếng Anh PTE Academic (Pearson Test of English Academic) được chấp nhận cho hầu hết các loại visa Úc, từ du học đến định cư tay nghề.</p><h2>Visa du học và sau đại học</h2><p>Visa du học 500 và visa làm việc sau tốt nghiệp 485 đều chấp nhận điểm PTE Academic với mức yêu cầu khác nhau.</p><h2>Visa tay nghề</h2><p>Các diện 189, 190, 491 tính điểm tiếng Anh vào thang điểm định cư; điểm PTE càng cao, điểm hồ sơ càng cao.</p><h2>Visa lao động kỳ nghỉ 462</h2><p>Diện 462 yêu cầu trình độ tiếng Anh tối thiểu, PTE là lựa chọn nhanh nhờ kết quả trả về trong vài ngày.</p>",
+   "output": "<p>Chứng chỉ tiếng Anh PTE Academic (Pearson Test of English Academic) được chấp nhận cho hầu hết các loại visa Úc, từ du học đến định cư tay nghề.</p><h2>Visa du học và sau đại học</h2><p>Visa du học 500 và visa làm việc sau tốt nghiệp 485 đều chấp nhận điểm PTE Academic với mức yêu cầu khác nhau.</p><h2>Visa tay nghề</h2><p>Các diện 189, 190, 491 tính điểm tiếng Anh vào thang điểm định cư; điểm PTE càng cao, điểm hồ sơ càng cao.</p><h2>Visa lao động kỳ nghỉ 462</h2><p>Diện 462 yêu cầu trình độ tiếng Anh tối thiểu, PTE là lựa chọn nhanh nhờ kết quả trả về trong vài ngày.</p>"
+  },
+  {
+   "input": "<p>Canada chính thức chấp nhận PTE Core cho hồ sơ định cư. Điều này mở thêm lựa chọn cho người cần chứng chỉ nhanh và linh hoạt.</p><h2>PTE Core là gì</h2><p>PTE Core là bài thi tiếng Anh tổng quát của Pearson, được IRCC chấp nhận cho các chương trình định cư kinh tế.</p><h2>Lợi thế so với các bài thi khác</h2><ul><li><p>Thi hoàn toàn trên máy</p></li><li><p>Kết quả thường có trong 2 ngày</p></li><li><p>Lịch thi dày, dễ chọn ngày phù hợp</p></li></ul><h2>Lưu ý khi chuẩn bị</h2><p>PTE Core khác PTE Academic về nội dung, nên cần luyện đúng dạng bài của PTE Core.</p>",
+   "output": "<p>Canada chính thức chấp nhận PTE Core cho hồ sơ định cư. Điều này mở thêm lựa chọn cho người cần chứng chỉ nhanh và linh hoạt.</p><h2>PTE Core là gì</h2><p>PTE Core là bài thi tiếng Anh tổng quát của Pearson, được IRCC chấp nhận cho các chương trình định cư kinh tế.</p><h2>Lợi thế so với các bài thi khác</h2><ul><li><p>Thi hoàn toàn trên máy</p></li><li><p>Kết quả thường có trong 2 ngày</p></li><li><p>Lịch thi dày, dễ chọn ngày phù hợp</p></li></ul><h2>Lưu ý khi chuẩn bị</h2><p>PTE Core khác PTE Academic về nội dung, nên cần luyện đúng dạng bài của PTE Core.</p>"
+  },
+  {
+   "input": "<p>Hai dạng bài Speaking mới và thời lượng bài thi được điều chỉnh từ tháng 8/2026.</p><h2>Hai dạng bài mới</h2><p>Summarize Group Discussion và Respond to a Situation được bổ sung vào phần Speaking.</p><h2>Thời lượng bài thi</h2><p>Tổng thời gian thi vẫn khoảng 2 giờ, nhưng phân bổ giữa các phần thay đổi nhẹ.</p><h2>Học viên cần làm gì</h2><p>Ôn thêm hai dạng bài mới và luyện đề theo cấu trúc cập nhật trước khi thi.</p>",
+   "output": "<p>Hai dạng bài Speaking mới và thời lượng bài thi được điều chỉnh từ tháng 8/2026.</p><h2>Hai dạng bài mới</h2><p>Summarize Group Discussion và Respond to a Situation được bổ sung vào phần Speaking.</p><h2>Thời lượng bài thi</h2><p>Tổng thời gian thi vẫn khoảng 2 giờ, nhưng phân bổ giữa các phần thay đổi nhẹ.</p><h2>Học viên cần làm gì</h2><p>Ôn thêm hai dạng bài mới và luyện đề theo cấu trúc cập nhật trước khi thi.</p>"
+  },
+  {
+   "input": "<p>Tổng hợp các ngày thi còn chỗ và cách đặt lịch sớm để chủ động thời gian ôn luyện.</p><h2>Các địa điểm thi</h2><p>Pearson tổ chức thi thường xuyên tại Hà Nội, Đà Nẵng và TP.HCM, mỗi tuần nhiều ca.</p><h2>Đặt lịch sớm</h2><p>Các tháng cao điểm hồ sơ thường kín lịch trước 2–3 tuần, nên đặt chỗ ngay khi chốt ngày thi.</p>",
+   "output": "<p>Tổng hợp các ngày thi còn chỗ và cách đặt lịch sớm để chủ động thời gian ôn luyện.</p><h2>Các địa điểm thi</h2><p>Pearson tổ chức thi thường xuyên tại Hà Nội, Đà Nẵng và TP.HCM, mỗi tuần nhiều ca.</p><h2>Đặt lịch sớm</h2><p>Các tháng cao điểm hồ sơ thường kín lịch trước 2–3 tuần, nên đặt chỗ ngay khi chốt ngày thi.</p>"
+  },
+  {
+   "input": "<p>Mức điểm PTE tối thiểu cho từng bậc học và những lưu ý khi nộp hồ sơ du học New Zealand.</p><h2>Mức điểm theo bậc học</h2><p>Bậc cử nhân thường yêu cầu PTE 50–58, bậc thạc sĩ từ 58 trở lên tuỳ trường.</p><h2>Lưu ý khi nộp hồ sơ</h2><p>Kiểm tra yêu cầu riêng của trường và ngành học vì một số ngành đòi hỏi điểm kỹ năng tối thiểu.</p>",
+   "output": "<p>Mức điểm PTE tối thiểu cho từng bậc học và những lưu ý khi nộp hồ sơ du học New Zealand.</p><h2>Mức điểm theo bậc học</h2><p>Bậc cử nhân thường yêu cầu PTE 50–58, bậc thạc sĩ từ 58 trở lên tuỳ trường.</p><h2>Lưu ý khi nộp hồ sơ</h2><p>Kiểm tra yêu cầu riêng của trường và ngành học vì một số ngành đòi hỏi điểm kỹ năng tối thiểu.</p>"
+  },
+  {
+   "input": "<p>Kết quả PTE thường có sau 48 giờ; bạn có thể gửi điểm miễn phí cho nhiều trường và cơ quan di trú.</p><h2>Khi nào có kết quả</h2><p>Phần lớn thí sinh nhận email báo kết quả trong vòng 48 giờ sau khi thi.</p><h2>Gửi điểm cho trường</h2><p>Đăng nhập tài khoản Pearson, chọn Send scores và tìm tên trường hoặc cơ quan di trú cần gửi.</p>",
+   "output": "<p>Kết quả PTE thường có sau 48 giờ; bạn có thể gửi điểm miễn phí cho nhiều trường và cơ quan di trú.</p><h2>Khi nào có kết quả</h2><p>Phần lớn thí sinh nhận email báo kết quả trong vòng 48 giờ sau khi thi.</p><h2>Gửi điểm cho trường</h2><p>Đăng nhập tài khoản Pearson, chọn Send scores và tìm tên trường hoặc cơ quan di trú cần gửi.</p>"
+  },
+  {
+   "input": "<p>Tổng quan các phần Speaking &amp; Writing, Reading, Listening và cách một dạng câu hỏi được tính điểm cho nhiều kỹ năng cùng lúc.</p><h2>Các phần thi</h2><p>Bài thi gồm ba phần: Speaking &amp; Writing, Reading và Listening. Nhiều dạng câu hỏi được tính điểm cho hơn một kỹ năng.</p><h2>Thời lượng</h2><p>Tổng thời gian thi khoảng 2 giờ, có thời gian nghỉ tuỳ chọn giữa các phần.</p><h2>Thang điểm</h2><p>Điểm được tính trên thang 10–90 cho điểm tổng và từng kỹ năng giao tiếp.</p>",
+   "output": "<p>Tổng quan các phần Speaking &amp; Writing, Reading, Listening và cách một dạng câu hỏi được tính điểm cho nhiều kỹ năng cùng lúc.</p><h2>Các phần thi</h2><p>Bài thi gồm ba phần: Speaking &amp; Writing, Reading và Listening. Nhiều dạng câu hỏi được tính điểm cho hơn một kỹ năng.</p><h2>Thời lượng</h2><p>Tổng thời gian thi khoảng 2 giờ, có thời gian nghỉ tuỳ chọn giữa các phần.</p><h2>Thang điểm</h2><p>Điểm được tính trên thang 10–90 cho điểm tổng và từng kỹ năng giao tiếp.</p>"
+  },
+  {
+   "input": "<p>Phần thi dài nhất (76–84 phút) đánh giá khả năng nói và viết qua 9 dạng bài.</p><h2>Các dạng bài Speaking</h2><ul><li><p>Read Aloud</p></li><li><p>Repeat Sentence</p></li><li><p>Describe Image</p></li><li><p>Re-tell Lecture</p></li><li><p>Answer Short Question</p></li></ul><h2>Các dạng bài Writing</h2><ul><li><p>Summarize Written Text</p></li><li><p>Write Essay</p></li></ul><h2>Phân bổ thời gian</h2><p>Speaking chạy theo đồng hồ từng câu; Writing có thời gian riêng cho mỗi bài viết.</p>",
+   "output": "<p>Phần thi dài nhất (76–84 phút) đánh giá khả năng nói và viết qua 9 dạng bài.</p><h2>Các dạng bài Speaking</h2><ul><li><p>Read Aloud</p></li><li><p>Repeat Sentence</p></li><li><p>Describe Image</p></li><li><p>Re-tell Lecture</p></li><li><p>Answer Short Question</p></li></ul><h2>Các dạng bài Writing</h2><ul><li><p>Summarize Written Text</p></li><li><p>Write Essay</p></li></ul><h2>Phân bổ thời gian</h2><p>Speaking chạy theo đồng hồ từng câu; Writing có thời gian riêng cho mỗi bài viết.</p>"
+  },
+  {
+   "input": "<p>Phần Reading kéo dài 23–30 phút với đồng hồ chung cho cả phần, nên phân bổ thời gian là chìa khoá.</p><h2>Năm dạng bài</h2><ul><li><p>Reading &amp; Writing Fill in the Blanks</p></li><li><p>Multiple Choice, Multiple Answers</p></li><li><p>Re-order Paragraphs</p></li><li><p>Reading Fill in the Blanks</p></li><li><p>Multiple Choice, Single Answer</p></li></ul><h2>Phân bổ thời gian</h2><p>Dành nhiều thời gian hơn cho hai dạng Fill in the Blanks vì chúng chiếm phần lớn điểm Reading.</p>",
+   "output": "<p>Phần Reading kéo dài 23–30 phút với đồng hồ chung cho cả phần, nên phân bổ thời gian là chìa khoá.</p><h2>Năm dạng bài</h2><ul><li><p>Reading &amp; Writing Fill in the Blanks</p></li><li><p>Multiple Choice, Multiple Answers</p></li><li><p>Re-order Paragraphs</p></li><li><p>Reading Fill in the Blanks</p></li><li><p>Multiple Choice, Single Answer</p></li></ul><h2>Phân bổ thời gian</h2><p>Dành nhiều thời gian hơn cho hai dạng Fill in the Blanks vì chúng chiếm phần lớn điểm Reading.</p>"
+  },
+  {
+   "input": "<p>Phần Listening (31–39 phút) dùng bản ghi âm thật; ghi chú đúng cách giúp bạn không bỏ sót ý.</p><h2>Tám dạng bài</h2><p>Từ Summarize Spoken Text đến Write From Dictation, mỗi bản ghi chỉ được nghe một lần.</p><h2>Mẹo ghi chú</h2><p>Ghi từ khoá và ký hiệu thay vì cả câu, để còn thời gian nghe ý tiếp theo.</p>",
+   "output": "<p>Phần Listening (31–39 phút) dùng bản ghi âm thật; ghi chú đúng cách giúp bạn không bỏ sót ý.</p><h2>Tám dạng bài</h2><p>Từ Summarize Spoken Text đến Write From Dictation, mỗi bản ghi chỉ được nghe một lần.</p><h2>Mẹo ghi chú</h2><p>Ghi từ khoá và ký hiệu thay vì cả câu, để còn thời gian nghe ý tiếp theo.</p>"
+  },
+  {
+   "input": "<p>Hiểu cách máy chấm tính điểm Content, Form và Oral Fluency để ôn luyện đúng trọng tâm.</p><h2>Chấm chéo kỹ năng</h2><p>Một câu trả lời có thể đóng góp điểm cho hai kỹ năng, ví dụ Repeat Sentence tính cho cả Speaking và Listening.</p><h2>Ba tiêu chí chính</h2><ul><li><p>Content: nội dung đúng và đủ</p></li><li><p>Form: đúng hình thức, độ dài</p></li><li><p>Phát âm và độ trôi chảy cho phần nói</p></li></ul>",
+   "output": "<p>Hiểu cách máy chấm tính điểm Content, Form và Oral Fluency để ôn luyện đúng trọng tâm.</p><h2>Chấm chéo kỹ năng</h2><p>Một câu trả lời có thể đóng góp điểm cho hai kỹ năng, ví dụ Repeat Sentence tính cho cả Speaking và Listening.</p><h2>Ba tiêu chí chính</h2><ul><li><p>Content: nội dung đúng và đủ</p></li><li><p>Form: đúng hình thức, độ dài</p></li><li><p>Phát âm và độ trôi chảy cho phần nói</p></li></ul>"
+  },
+  {
+   "input": "<p>Ba bài thi PTE phục vụ những mục đích khác nhau; chọn đúng bài thi giúp bạn tiết kiệm thời gian và chi phí.</p><h2>PTE Academic</h2><p>Dành cho du học và hầu hết các loại visa Úc, New Zealand.</p><h2>PTE Core</h2><p>Dành cho hồ sơ định cư và làm việc tại Canada.</p><h2>PTE UKVI</h2><p>Dành cho các loại visa Vương quốc Anh có yêu cầu bài thi được Home Office công nhận.</p>",
+   "output": "<p>Ba bài thi PTE phục vụ những mục đích khác nhau; chọn đúng bài thi giúp bạn tiết kiệm thời gian và chi phí.</p><h2>PTE Academic</h2><p>Dành cho du học và hầu hết các loại visa Úc, New Zealand.</p><h2>PTE Core</h2><p>Dành cho hồ sơ định cư và làm việc tại Canada.</p><h2>PTE UKVI</h2><p>Dành cho các loại visa Vương quốc Anh có yêu cầu bài thi được Home Office công nhận.</p>"
+  },
+  {
+   "input": "<p>Hi<script>alert(1)</script> there</p>",
+   "output": "<p>Hi there</p>"
+  },
+  {
+   "input": "<script src=\"https://evil.example/x.js\"></script><p>after</p>",
+   "output": "<p>after</p>"
+  },
+  {
+   "input": "<img src=x onerror=alert(1)><p onclick=\"alert(1)\" onmouseover=\"x()\">click</p>",
+   "output": "<p>click</p>"
+  },
+  {
+   "input": "<p style=\"color:red\" class=\"lead\" id=\"x\" data-x=\"1\">styled p</p>",
+   "output": "<p>styled p</p>"
+  },
+  {
+   "input": "<svg onload=alert(1)><circle r=\"5\"/></svg><p>svg gone</p>",
+   "output": "<p>svg gone</p>"
+  },
+  {
+   "input": "<math><mi xlink:href=\"javascript:alert(1)\">x</mi></math>",
+   "output": "x"
+  },
+  {
+   "input": "<style>p{color:red}</style><p>style tag</p>",
+   "output": "<p>style tag</p>"
+  },
+  {
+   "input": "<textarea><b>raw</b></textarea><select><option>o<b>x</b></option></select><xmp><b>x</b></xmp>",
+   "output": ""
+  },
+  {
+   "input": "<noscript><p>no js</p></noscript>",
+   "output": "<p>no js</p>"
+  },
+  {
+   "input": "<object data=\"javascript:alert(1)\"></object><embed src=\"javascript:alert(1)\">",
+   "output": ""
+  },
+  {
+   "input": "<form action=\"javascript:alert(1)\"><input type=\"text\" value=\"x\"><button formaction=\"javascript:x\">b</button></form>",
+   "output": "b"
+  },
+  {
+   "input": "<body onload=\"alert(1)\"><p>body</p></body>",
+   "output": "<p>body</p>"
+  },
+  {
+   "input": "<p>a</p><!-- comment --><p>b</p><!--[if IE]><script>x</script><![endif]-->",
+   "output": "<p>a</p><p>b</p>"
+  },
+  {
+   "input": "<![CDATA[<script>alert(1)</script>]]><p>cdata</p>",
+   "output": "alert(1)]]&gt;<p>cdata</p>"
+  },
+  {
+   "input": "<?xml version=\"1.0\"?><!DOCTYPE html><p>doctype</p>",
+   "output": "<p>doctype</p>"
+  },
+  {
+   "input": "<a href=\"javascript:alert(1)\">js link</a>",
+   "output": "<a>js link</a>"
+  },
+  {
+   "input": "<a href=\"JaVaScRiPt:alert(1)\">mixed case</a>",
+   "output": "<a>mixed case</a>"
+  },
+  {
+   "input": "<a href=\" javascript:alert(1)\">leading space</a>",
+   "output": "<a>leading space</a>"
+  },
+  {
+   "input": "<a href=\"java&#x09;script:alert(1)\">tab entity</a>",
+   "output": "<a>tab entity</a>"
+  },
+  {
+   "input": "<a href=\"jav&#13;ascript:alert(1)\">cr entity</a>",
+   "output": "<a>cr entity</a>"
+  },
+  {
+   "input": "<a href=\"java<!-- x -->script:alert(1)\">comment</a>",
+   "output": "<a>comment</a>"
+  },
+  {
+   "input": "<a href=\"data:text/html;base64,PHNjcmlwdD4=\">data</a>",
+   "output": "<a>data</a>"
+  },
+  {
+   "input": "<a href=\"vbscript:msgbox(1)\">vb</a>",
+   "output": "<a>vb</a>"
+  },
+  {
+   "input": "<a href=\"//evil.example/x\">protocol relative</a>",
+   "output": "<a>protocol relative</a>"
+  },
+  {
+   "input": "<a href=\"\\\\evil.example\\x\">backslashes</a>",
+   "output": "<a>backslashes</a>"
+  },
+  {
+   "input": "<a href=\"https://timpte.vn/khoa-hoc\" target=\"_blank\">blank</a>",
+   "output": "<a href=\"https://timpte.vn/khoa-hoc\" target=\"_blank\" rel=\"noopener noreferrer\">blank</a>"
+  },
+  {
+   "input": "<a href=\"https://timpte.vn\" target=\"_BLANK\" rel=\"nofollow\">upper blank</a>",
+   "output": "<a href=\"https://timpte.vn\">upper blank</a>"
+  },
+  {
+   "input": "<a href=\"/khoa-hoc\" target=\"_self\" title=\"t\">relative</a>",
+   "output": "<a href=\"/khoa-hoc\">relative</a>"
+  },
+  {
+   "input": "<a href=\"#muc-1\">anchor</a><a href=\"?q=1\">query</a>",
+   "output": "<a href=\"#muc-1\">anchor</a><a href=\"?q=1\">query</a>"
+  },
+  {
+   "input": "<a href=\"mailto:hello@timpte.vn\">mail</a> <a href=\"tel:+84901234567\">tel</a> <a href=\"ftp://x.example/f\">ftp</a>",
+   "output": "<a href=\"mailto:hello@timpte.vn\">mail</a> <a href=\"tel:+84901234567\">tel</a> <a>ftp</a>"
+  },
+  {
+   "input": "<a>no href</a> <a href>bare href</a> <a href=\"\">empty href</a>",
+   "output": "<a href>no href</a> <a>bare href</a> <a>empty href</a>"
+  },
+  {
+   "input": "<a href=\"https://a.example/?a=1&amp;b=&quot;2&quot;\">quotes</a>",
+   "output": "<a href=\"https://a.example/?a=1&amp;b=&quot;2&quot;\">quotes</a>"
+  },
+  {
+   "input": "<a href=\"https://a.example/<b>\">angle</a>",
+   "output": "<a href=\"https://a.example/&lt;b&gt;\">angle</a>"
+  },
+  {
+   "input": "<a name=\"top\" id=\"top\">named</a>",
+   "output": "<a href>named</a>"
+  },
+  {
+   "input": "<figure><iframe src=\"https://www.youtube.com/embed/dQw4w9WgXcQ\" title=\"YouTube\" allowfullscreen width=\"560\" height=\"315\" frameborder=\"0\"></iframe></figure>",
+   "output": "<figure><iframe src=\"https://www.youtube.com/embed/dQw4w9WgXcQ\" title=\"YouTube\" allowfullscreen></iframe></figure>"
+  },
+  {
+   "input": "<iframe src=\"https://youtube.com/embed/abc\" allowfullscreen=\"true\"></iframe>",
+   "output": "<iframe src=\"https://youtube.com/embed/abc\" allowfullscreen=\"true\"></iframe>"
+  },
+  {
+   "input": "<iframe src=\"https://www.youtube-nocookie.com/embed/abc\"></iframe>",
+   "output": "<iframe src=\"https://www.youtube-nocookie.com/embed/abc\"></iframe>"
+  },
+  {
+   "input": "<iframe src=\"https://evil.example/embed\"></iframe>",
+   "output": "<iframe></iframe>"
+  },
+  {
+   "input": "<iframe src=\"http://www.youtube.com/embed/abc\"></iframe>",
+   "output": "<iframe></iframe>"
+  },
+  {
+   "input": "<iframe src=\"//www.youtube.com/embed/abc\"></iframe>",
+   "output": "<iframe></iframe>"
+  },
+  {
+   "input": "<iframe src=\"/embed/abc\"></iframe>",
+   "output": "<iframe></iframe>"
+  },
+  {
+   "input": "<iframe src=\"javascript:alert(1)\"></iframe>",
+   "output": "<iframe></iframe>"
+  },
+  {
+   "input": "<iframe src=\"https://www.youtube.com.evil.example/embed\"></iframe>",
+   "output": "<iframe></iframe>"
+  },
+  {
+   "input": "<iframe src=\"https://evil.example@www.youtube.com/embed/x\"></iframe>",
+   "output": "<iframe src=\"https://evil.example@www.youtube.com/embed/x\"></iframe>"
+  },
+  {
+   "input": "<iframe src=\"https://WWW.YOUTUBE.COM:443/embed/x\"></iframe>",
+   "output": "<iframe src=\"https://WWW.YOUTUBE.COM:443/embed/x\"></iframe>"
+  },
+  {
+   "input": "<iframe src=\"HTTPS://www.youtube.com/embed/x\" title=\"\"></iframe>",
+   "output": "<iframe src=\"HTTPS://www.youtube.com/embed/x\"></iframe>"
+  },
+  {
+   "input": "<iframe src=\"https:/\\www.youtube.com/embed/x\"></iframe>",
+   "output": "<iframe src=\"https:/\\www.youtube.com/embed/x\"></iframe>"
+  },
+  {
+   "input": "<iframe srcdoc=\"<script>alert(1)</script>\"></iframe>",
+   "output": "<iframe></iframe>"
+  },
+  {
+   "input": "<iframe src=\"https://www.youtube.com/embed/x\">fallback <b>bold</b> &amp; more</iframe>",
+   "output": "<iframe src=\"https://www.youtube.com/embed/x\">fallback &lt;b&gt;bold&lt;/b&gt; &amp;amp; more</iframe>"
+  },
+  {
+   "input": "<iframe src=\"https://www.youtube.com/embed/x\"><script>alert(1)</script></iframe>",
+   "output": "<iframe src=\"https://www.youtube.com/embed/x\">&lt;script&gt;alert(1)&lt;/script&gt;</iframe>"
+  },
+  {
+   "input": "<video src=\"https://cdn.example/clip.mp4\" controls autoplay loop poster=\"javascript:x\">fallback</video>",
+   "output": "<video src=\"https://cdn.example/clip.mp4\" controls>fallback</video>"
+  },
+  {
+   "input": "<video src=\"/api/v1/media/0b6f.mp4\"></video>",
+   "output": "<video src=\"/api/v1/media/0b6f.mp4\" controls></video>"
+  },
+  {
+   "input": "<video src=\"/api/v1/media/0b6f.webm\"></video>",
+   "output": ""
+  },
+  {
+   "input": "<video src=\"https://cdn.example/clip.MP4?x=1#t=2\"></video>",
+   "output": "<video src=\"https://cdn.example/clip.MP4?x=1#t=2\" controls></video>"
+  },
+  {
+   "input": "<video src=\"javascript:alert(1)//.mp4\"></video>",
+   "output": ""
+  },
+  {
+   "input": "<video src=\"/uploads/a.mp4\">relative</video>",
+   "output": ""
+  },
+  {
+   "input": "<video>no src</video>",
+   "output": ""
+  },
+  {
+   "input": "<video src=\"https://cdn.example/a.mp4\"><source src=\"x.mp4\"><b>in video</b></video>",
+   "output": "<video src=\"https://cdn.example/a.mp4\" controls><strong>in video</strong></video>"
+  },
+  {
+   "input": "<span style=\"color: #958DF1\">hex</span>",
+   "output": "<span style=\"color:#958DF1\">hex</span>"
+  },
+  {
+   "input": "<span style=\"color: rgb(149, 141, 241)\">rgb</span>",
+   "output": "<span style=\"color:rgb(149, 141, 241)\">rgb</span>"
+  },
+  {
+   "input": "<span style=\"background-color: rgba(1,2,3,0.5); color:#abc\">rgba</span>",
+   "output": "<span style=\"background-color:rgba(1,2,3,0.5);color:#abc\">rgba</span>"
+  },
+  {
+   "input": "<span style=\"color: red\">named colour</span>",
+   "output": "<span>named colour</span>"
+  },
+  {
+   "input": "<span style=\"font-size: 40px; color: #000\">size dropped</span>",
+   "output": "<span style=\"color:#000\">size dropped</span>"
+  },
+  {
+   "input": "<span style=\"color:#fff; foo\">unknown word</span>",
+   "output": "<span>unknown word</span>"
+  },
+  {
+   "input": "<span style=\"COLOR:#fff\">upper prop</span>",
+   "output": "<span>upper prop</span>"
+  },
+  {
+   "input": "<span style=\"color:#fff !important\">important</span>",
+   "output": "<span style=\"color:#fff !important\">important</span>"
+  },
+  {
+   "input": "<span style=\"color: #fff ! IMPORTANT ;\">important 2</span>",
+   "output": "<span style=\"color:#fff !important\">important 2</span>"
+  },
+  {
+   "input": "<span style=\"color: /*c*/ #fff\">comment</span>",
+   "output": "<span style=\"color:#fff\">comment</span>"
+  },
+  {
+   "input": "<span style=\"color: url(javascript:alert(1))\">url</span>",
+   "output": "<span>url</span>"
+  },
+  {
+   "input": "<span style=\"background-color: #ffff00; color: expression(alert(1))\">expression</span>",
+   "output": "<span style=\"background-color:#ffff00\">expression</span>"
+  },
+  {
+   "input": "<span style=\"color:rgb(1,2,3\">unclosed</span>",
+   "output": "<span>unclosed</span>"
+  },
+  {
+   "input": "<span style=\"\">empty style</span><span>plain</span>",
+   "output": "<span>empty style</span><span>plain</span>"
+  },
+  {
+   "input": "<span style=\"color:#fff;;background-color:#000;\">double semicolons</span>",
+   "output": "<span style=\"color:#fff;background-color:#000\">double semicolons</span>"
+  },
+  {
+   "input": "<span class=\"x\" data-y=\"1\" style=\"color:#123456\">span attrs</span>",
+   "output": "<span style=\"color:#123456\">span attrs</span>"
+  },
+  {
+   "input": "<p><span style=\"color: #e03e2d\"><strong>bold red</strong></span></p>",
+   "output": "<p><span style=\"color:#e03e2d\"><strong>bold red</strong></span></p>"
+  },
+  {
+   "input": "<h1>Title one</h1><h4>Sub four</h4><h5>Five</h5><h6>Six</h6>",
+   "output": "<h2>Title one</h2><h3>Sub four</h3>FiveSix"
+  },
+  {
+   "input": "<b>bold</b> <i>italic</i> <u>under</u> <s>strike</s> <code>code</code>",
+   "output": "<strong>bold</strong> <em>italic</em> under strike code"
+  },
+  {
+   "input": "<h2 id=\"a\" class=\"b\">Heading <em>two</em></h2><h3 style=\"color:#fff\">Three</h3>",
+   "output": "<h2>Heading <em>two</em></h2><h3>Three</h3>"
+  },
+  {
+   "input": "<ul><li><p>one</p></li><li><p>two</p></li></ul><ol><li>first</li></ol>",
+   "output": "<ul><li><p>one</p></li><li><p>two</p></li></ul><ol><li>first</li></ol>"
+  },
+  {
+   "input": "<blockquote><p>quote</p></blockquote><aside class=\"tip\"><h2>Mẹo</h2><p>aside</p></aside>",
+   "output": "<blockquote><p>quote</p></blockquote><aside><h2>Mẹo</h2><p>aside</p></aside>"
+  },
+  {
+   "input": "<div><section><article><p>nested blocks</p></article></section></div>",
+   "output": "<p>nested blocks</p>"
+  },
+  {
+   "input": "<p>line<br>break<br/>again<br />x</p>",
+   "output": "<p>line<br />break<br />again<br />x</p>"
+  },
+  {
+   "input": "<hr><p>after hr</p>",
+   "output": "<p>after hr</p>"
+  },
+  {
+   "input": "<table style=\"min-width: 50px\"><colgroup><col style=\"min-width: 25px\"><col></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>H</p></th><th colspan=\"2\" rowspan=\"1\"><p>I</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>a</p></td><td colspan=\"\" rowspan=\"3\" style=\"x\"><p>b</p></td></tr></tbody></table>",
+   "output": "<table><colgroup><col /><col /></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>H</p></th><th colspan=\"2\" rowspan=\"1\"><p>I</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>a</p></td><td rowspan=\"3\"><p>b</p></td></tr></tbody></table>"
+  },
+  {
+   "input": "<table><thead><tr><th>H</th></tr></thead><tbody><tr><td>c</td></tr></tbody></table>",
+   "output": "<table><thead><tr><th>H</th></tr></thead><tbody><tr><td>c</td></tr></tbody></table>"
+  },
+  {
+   "input": "<table><tr><td>no tbody</td></tr></table>",
+   "output": "<table><tr><td>no tbody</td></tr></table>"
+  },
+  {
+   "input": "<p>a &amp; b &lt; c &gt; d &quot;e&quot; &#39;f&#39; &nbsp;g &copy; &#x1F600; &unknown;</p>",
+   "output": "<p>a &amp; b &lt; c &gt; d \"e\" 'f'  g © 😀 &amp;unknown;</p>"
+  },
+  {
+   "input": "<p>Tiếng Việt có dấu: Đường đến 79+ PTE — “ngoặc kép”</p>",
+   "output": "<p>Tiếng Việt có dấu: Đường đến 79+ PTE — “ngoặc kép”</p>"
+  },
+  {
+   "input": "<p>x<div>y</div>z</p>",
+   "output": "<p>x</p>yz<p></p>"
+  },
+  {
+   "input": "<p><strong>a<em>b</strong>c</em></p>",
+   "output": "<p><strong>a<em>b</em></strong>c</p>"
+  },
+  {
+   "input": "<p>unclosed <strong>bold",
+   "output": "<p>unclosed <strong>bold</strong></p>"
+  },
+  {
+   "input": "<p>one<p>two",
+   "output": "<p>one</p><p>two</p>"
+  },
+  {
+   "input": "<ul><li>a<li>b</ul>",
+   "output": "<ul><li>a</li><li>b</li></ul>"
+  },
+  {
+   "input": "</p>stray end<p>x</p>",
+   "output": "<p></p>stray end<p>x</p>"
+  },
+  {
+   "input": "<img src=\"https://timpte.vn/a.jpg\" alt=\"no images\">",
+   "output": ""
+  },
+  {
+   "input": "<figure><img src=\"a.jpg\"><figcaption>cap</figcaption></figure>",
+   "output": "<figure>cap</figure>"
+  },
+  {
+   "input": "  <p>  spaced  </p>  ",
+   "output": "<p>  spaced  </p>"
+  },
+  {
+   "input": "\n\n<p>new lines</p>\n",
+   "output": "<p>new lines</p>"
+  },
+  {
+   "input": "plain text only",
+   "output": "plain text only"
+  },
+  {
+   "input": "a < b and c > d",
+   "output": "a &lt; b and c &gt; d"
+  },
+  {
+   "input": "<p> </p>",
+   "output": "<p> </p>"
+  },
+  {
+   "input": "<P CLASS=\"X\">UPPER</P><STRONG>S</STRONG>",
+   "output": "<p>UPPER</p><strong>S</strong>"
+  },
+  {
+   "input": "<p title=\"t\" lang=\"vi\" dir=\"ltr\">attrs on p</p>",
+   "output": "<p>attrs on p</p>"
+  },
+  {
+   "input": "<details><summary>s</summary>d</details>",
+   "output": "sd"
+  },
+  {
+   "input": "<label>l</label><button>b</button>",
+   "output": "lb"
+  }
+ ],
+ "text": [
+  {
+   "input": "<p>Repeat Sentence được tính điểm cho cả Speaking và Listening, nên mỗi câu nói trọn vẹn là điểm cộng cho hai kỹ năng cùng lúc.</p><p>Bài viết tổng hợp cách luyện mà giáo viên TIM áp dụng cho học viên ở mọi Target.</p><h2>Vì sao Repeat Sentence quan trọng</h2><p>Mỗi câu chỉ dài 3–9 giây nhưng xuất hiện 10–12 lần trong bài thi. Máy chấm đánh giá nội dung, phát âm và độ trôi chảy.</p><h2>Chia câu theo cụm nghĩa</h2><p>Thay vì cố nhớ từng từ, hãy nghe theo cụm: chủ ngữ, động từ, phần bổ nghĩa. Ba cụm là đủ để nói lại phần lớn câu.</p><ul><li><p>Nghe cụm đầu và cụm cuối thật rõ</p></li><li><p>Ghép phần giữa bằng từ khoá</p></li><li><p>Nói ngay sau tiếng bíp, không ngập ngừng</p></li></ul><h2>Những lỗi khiến máy chấm trừ điểm Fluency</h2><p>Dừng giữa chừng để nhớ từ, lặp lại từ hoặc sửa câu làm điểm Oral Fluency giảm rõ rệt. Nói tiếp dù thiếu vài từ vẫn tốt hơn dừng lại.</p><aside><h2>Mẹo từ giáo viên TIM</h2><p>Ghi âm 10 câu mỗi ngày và nghe lại: chỉ cần sửa nhịp nói, điểm Fluency sẽ tăng trước điểm Content.</p></aside>",
+   "text": "Repeat Sentence được tính điểm cho cả Speaking và Listening, nên mỗi câu nói trọn vẹn là điểm cộng cho hai kỹ năng cùng lúc. Bài viết tổng hợp cách luyện mà giáo viên TIM áp dụng cho học viên ở mọi Target. Vì sao Repeat Sentence quan trọng Mỗi câu chỉ dài 3–9 giây nhưng xuất hiện 10–12 lần trong bài thi. Máy chấm đánh giá nội dung, phát âm và độ trôi chảy. Chia câu theo cụm nghĩa Thay vì cố nhớ từng từ, hãy nghe theo cụm: chủ ngữ, động từ, phần bổ nghĩa. Ba cụm là đủ để nói lại phần lớn câu. Nghe cụm đầu và cụm cuối thật rõ Ghép phần giữa bằng từ khoá Nói ngay sau tiếng bíp, không ngập ngừng Những lỗi khiến máy chấm trừ điểm Fluency Dừng giữa chừng để nhớ từ, lặp lại từ hoặc sửa câu làm điểm Oral Fluency giảm rõ rệt. Nói tiếp dù thiếu vài từ vẫn tốt hơn dừng lại. Mẹo từ giáo viên TIM Ghi âm 10 câu mỗi ngày và nghe lại: chỉ cần sửa nhịp nói, điểm Fluency sẽ tăng trước điểm Content.",
+   "words": 193,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Vì sao Repeat Sentence quan trọng",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Chia câu theo cụm nghĩa",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Những lỗi khiến máy chấm trừ điểm Fluency",
+     "number": "03"
+    },
+    {
+     "level": 2,
+     "text": "Mẹo từ giáo viên TIM",
+     "number": "04"
+    }
+   ]
+  },
+  {
+   "input": "<p>Từ giấy tờ, giờ có mặt đến cách làm quen với micro và tai nghe khi thi.</p><h2>Giấy tờ và giờ có mặt</h2><p>Mang hộ chiếu còn hạn, trùng tên với tài khoản đăng ký. Có mặt trước giờ thi 30 phút để làm thủ tục và chụp ảnh.</p><h2>Làm quen với micro và tai nghe</h2><p>Trong phần kiểm tra thiết bị, hãy chỉnh micro cách miệng khoảng hai ngón tay và nói thử với âm lượng bình thường.</p><h2>Giữ nhịp trong suốt bài thi</h2><ul><li><p>Không dừng quá lâu ở một câu khó</p></li><li><p>Theo dõi đồng hồ ở góc màn hình</p></li><li><p>Uống nước và nghỉ ngắn ở phần nghỉ tuỳ chọn</p></li></ul>",
+   "text": "Từ giấy tờ, giờ có mặt đến cách làm quen với micro và tai nghe khi thi. Giấy tờ và giờ có mặt Mang hộ chiếu còn hạn, trùng tên với tài khoản đăng ký. Có mặt trước giờ thi 30 phút để làm thủ tục và chụp ảnh. Làm quen với micro và tai nghe Trong phần kiểm tra thiết bị, hãy chỉnh micro cách miệng khoảng hai ngón tay và nói thử với âm lượng bình thường. Giữ nhịp trong suốt bài thi Không dừng quá lâu ở một câu khó Theo dõi đồng hồ ở góc màn hình Uống nước và nghỉ ngắn ở phần nghỉ tuỳ chọn",
+   "words": 111,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Giấy tờ và giờ có mặt",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Làm quen với micro và tai nghe",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Giữ nhịp trong suốt bài thi",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Luyện đề không chữa, học mẹo thay vì rèn kỹ năng và cách sửa từng lỗi.</p><h2>Luyện đề nhưng không chữa</h2><p>Làm nhiều đề mà không xem lại lỗi khiến bạn lặp lại đúng những sai sót cũ. Mỗi đề cần ít nhất 30 phút chữa.</p><h2>Học mẹo thay vì rèn kỹ năng</h2><p>Mẹo giúp xử lý nhanh một số câu, nhưng điểm ổn định đến từ vốn từ, ngữ pháp và khả năng nghe hiểu.</p><h2>Cách sửa từng lỗi</h2><ul><li><p>Ghi lỗi vào sổ theo dạng bài</p></li><li><p>Ôn lại sổ lỗi trước mỗi buổi luyện</p></li><li><p>Thi thử định kỳ để đo tiến bộ</p></li></ul>",
+   "text": "Luyện đề không chữa, học mẹo thay vì rèn kỹ năng và cách sửa từng lỗi. Luyện đề nhưng không chữa Làm nhiều đề mà không xem lại lỗi khiến bạn lặp lại đúng những sai sót cũ. Mỗi đề cần ít nhất 30 phút chữa. Học mẹo thay vì rèn kỹ năng Mẹo giúp xử lý nhanh một số câu, nhưng điểm ổn định đến từ vốn từ, ngữ pháp và khả năng nghe hiểu. Cách sửa từng lỗi Ghi lỗi vào sổ theo dạng bài Ôn lại sổ lỗi trước mỗi buổi luyện Thi thử định kỳ để đo tiến bộ",
+   "words": 103,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Luyện đề nhưng không chữa",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Học mẹo thay vì rèn kỹ năng",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Cách sửa từng lỗi",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Nắm cấu trúc bài, cách mô tả xu hướng và những lỗi cần tránh.</p><h2>Cấu trúc một bài hoàn chỉnh</h2><p>Một bài gồm mở bài diễn đạt lại đề, đoạn tổng quan nêu xu hướng chính và hai đoạn thân bài mô tả số liệu.</p><h2>Mô tả xu hướng</h2><p>Dùng các cụm như rise sharply, remain stable, fluctuate để mô tả thay đổi; luôn kèm số liệu cụ thể.</p><h2>Lỗi cần tránh</h2><ul><li><p>Đưa ý kiến cá nhân vào bài</p></li><li><p>Liệt kê toàn bộ số liệu mà không so sánh</p></li><li><p>Thiếu đoạn tổng quan</p></li></ul>",
+   "text": "Nắm cấu trúc bài, cách mô tả xu hướng và những lỗi cần tránh. Cấu trúc một bài hoàn chỉnh Một bài gồm mở bài diễn đạt lại đề, đoạn tổng quan nêu xu hướng chính và hai đoạn thân bài mô tả số liệu. Mô tả xu hướng Dùng các cụm như rise sharply, remain stable, fluctuate để mô tả thay đổi; luôn kèm số liệu cụ thể. Lỗi cần tránh Đưa ý kiến cá nhân vào bài Liệt kê toàn bộ số liệu mà không so sánh Thiếu đoạn tổng quan",
+   "words": 93,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Cấu trúc một bài hoàn chỉnh",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Mô tả xu hướng",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Lỗi cần tránh",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Thay phiên bấm giờ, ghi âm và góp ý cho nhau về phát âm, nhịp nói.</p><h2>Chia vai rõ ràng</h2><p>Một người làm thí sinh, một người bấm giờ và ghi chú lỗi. Đổi vai sau mỗi dạng bài.</p><h2>Ghi âm và nghe lại</h2><p>Nghe lại bản ghi giúp cả hai nhận ra những chỗ ngập ngừng mà khi nói không để ý.</p><h2>Góp ý theo tiêu chí chấm</h2><ul><li><p>Nội dung có đủ ý chính không</p></li><li><p>Phát âm có rõ âm cuối không</p></li><li><p>Nhịp nói có đều không</p></li></ul>",
+   "text": "Thay phiên bấm giờ, ghi âm và góp ý cho nhau về phát âm, nhịp nói. Chia vai rõ ràng Một người làm thí sinh, một người bấm giờ và ghi chú lỗi. Đổi vai sau mỗi dạng bài. Ghi âm và nghe lại Nghe lại bản ghi giúp cả hai nhận ra những chỗ ngập ngừng mà khi nói không để ý. Góp ý theo tiêu chí chấm Nội dung có đủ ý chính không Phát âm có rõ âm cuối không Nhịp nói có đều không",
+   "words": 88,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Chia vai rõ ràng",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Ghi âm và nghe lại",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Góp ý theo tiêu chí chấm",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Hiểu điểm tổng và điểm từng kỹ năng để biết nên tập trung cải thiện phần nào.</p><h2>Điểm tổng và điểm kỹ năng</h2><p>Bảng điểm có điểm tổng (Overall) và bốn điểm kỹ năng giao tiếp: Listening, Reading, Speaking, Writing.</p><h2>Vì sao điểm tổng không bằng trung bình</h2><p>Nhiều dạng câu hỏi được tính cho hai kỹ năng, nên điểm tổng được tính từ toàn bộ câu trả lời chứ không lấy trung bình bốn kỹ năng.</p><h2>Dùng bảng điểm để lên kế hoạch</h2><p>So sánh từng kỹ năng với yêu cầu hồ sơ để biết phần nào cần ưu tiên trong lần thi tiếp theo.</p>",
+   "text": "Hiểu điểm tổng và điểm từng kỹ năng để biết nên tập trung cải thiện phần nào. Điểm tổng và điểm kỹ năng Bảng điểm có điểm tổng (Overall) và bốn điểm kỹ năng giao tiếp: Listening, Reading, Speaking, Writing. Vì sao điểm tổng không bằng trung bình Nhiều dạng câu hỏi được tính cho hai kỹ năng, nên điểm tổng được tính từ toàn bộ câu trả lời chứ không lấy trung bình bốn kỹ năng. Dùng bảng điểm để lên kế hoạch So sánh từng kỹ năng với yêu cầu hồ sơ để biết phần nào cần ưu tiên trong lần thi tiếp theo.",
+   "words": 106,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Điểm tổng và điểm kỹ năng",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Vì sao điểm tổng không bằng trung bình",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Dùng bảng điểm để lên kế hoạch",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Cần chứng chỉ tiếng Anh để định cư, Huyền Chinh nhận thấy mình bị mất gốc nhưng vẫn kịp về đích nhờ lộ trình đúng trọng tâm.</p><h2>Xuất phát điểm</h2><p>Huyền Chinh bắt đầu với vốn ngữ pháp rời rạc và gần như chưa luyện nói tiếng Anh sau nhiều năm đi làm.</p><h2>Lộ trình một tháng</h2><p>Hai tuần đầu tập trung vào phát âm và các dạng bài nhiều điểm; hai tuần sau luyện đề và chữa lỗi cùng giáo viên.</p><h2>Kết quả</h2><p>Bạn đạt Target ngay lần thi đầu tiên và kịp nộp hồ sơ định cư theo đúng kế hoạch.</p>",
+   "text": "Cần chứng chỉ tiếng Anh để định cư, Huyền Chinh nhận thấy mình bị mất gốc nhưng vẫn kịp về đích nhờ lộ trình đúng trọng tâm. Xuất phát điểm Huyền Chinh bắt đầu với vốn ngữ pháp rời rạc và gần như chưa luyện nói tiếng Anh sau nhiều năm đi làm. Lộ trình một tháng Hai tuần đầu tập trung vào phát âm và các dạng bài nhiều điểm; hai tuần sau luyện đề và chữa lỗi cùng giáo viên. Kết quả Bạn đạt Target ngay lần thi đầu tiên và kịp nộp hồ sơ định cư theo đúng kế hoạch.",
+   "words": 103,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Xuất phát điểm",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Lộ trình một tháng",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Kết quả",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Đậu Ballot 462, Tường Ni chỉ có 28 ngày gấp rút để hoàn thiện hồ sơ.</p><h2>28 ngày để có chứng chỉ</h2><p>Sau khi đậu Ballot, Tường Ni cần chứng chỉ tiếng Anh trước hạn nộp hồ sơ chưa đầy một tháng.</p><h2>Ưu tiên đúng phần</h2><p>Giáo viên giúp bạn ưu tiên các dạng bài Writing và Speaking có trọng số cao để tăng điểm nhanh nhất.</p><h2>Về đích</h2><p>Tường Ni đạt mức điểm yêu cầu và hoàn thiện hồ sơ trước hạn ba ngày.</p>",
+   "text": "Đậu Ballot 462, Tường Ni chỉ có 28 ngày gấp rút để hoàn thiện hồ sơ. 28 ngày để có chứng chỉ Sau khi đậu Ballot, Tường Ni cần chứng chỉ tiếng Anh trước hạn nộp hồ sơ chưa đầy một tháng. Ưu tiên đúng phần Giáo viên giúp bạn ưu tiên các dạng bài Writing và Speaking có trọng số cao để tăng điểm nhanh nhất. Về đích Tường Ni đạt mức điểm yêu cầu và hoàn thiện hồ sơ trước hạn ba ngày.",
+   "words": 85,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "28 ngày để có chứng chỉ",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Ưu tiên đúng phần",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Về đích",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Đọc theo cụm, giữ nhịp đều và không quay lại sửa từ để máy chấm đánh giá cao độ trôi chảy.</p><h2>Đọc lướt trong 30–40 giây chuẩn bị</h2><p>Dùng thời gian chuẩn bị để đánh dấu chỗ ngắt và đọc thầm những từ khó.</p><h2>Giữ nhịp đều</h2><p>Đọc với tốc độ nói chuyện bình thường; nhanh quá dễ nuốt âm cuối, chậm quá bị tính là ngập ngừng.</p><h2>Lỗi thường gặp</h2><p>Đọc ngắt quãng từng từ và ngập ngừng khi gặp từ dài là hai lỗi khiến điểm Oral Fluency thấp.</p>",
+   "text": "Đọc theo cụm, giữ nhịp đều và không quay lại sửa từ để máy chấm đánh giá cao độ trôi chảy. Đọc lướt trong 30–40 giây chuẩn bị Dùng thời gian chuẩn bị để đánh dấu chỗ ngắt và đọc thầm những từ khó. Giữ nhịp đều Đọc với tốc độ nói chuyện bình thường; nhanh quá dễ nuốt âm cuối, chậm quá bị tính là ngập ngừng. Lỗi thường gặp Đọc ngắt quãng từng từ và ngập ngừng khi gặp từ dài là hai lỗi khiến điểm Oral Fluency thấp.",
+   "words": 91,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Đọc lướt trong 30–40 giây chuẩn bị",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Giữ nhịp đều",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Lỗi thường gặp",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Một khung trả lời cố định giúp bạn nói trôi chảy với biểu đồ cột, đường, tròn hay bản đồ.</p><h2>Khung trả lời bốn câu</h2><ul><li><p>Giới thiệu biểu đồ</p></li><li><p>Nêu điểm cao nhất</p></li><li><p>Nêu điểm thấp nhất</p></li><li><p>Kết luận xu hướng</p></li></ul><h2>Luyện với nhiều dạng hình</h2><p>Áp dụng cùng một khung cho mọi dạng hình giúp bạn không bị bất ngờ trong phòng thi.</p>",
+   "text": "Một khung trả lời cố định giúp bạn nói trôi chảy với biểu đồ cột, đường, tròn hay bản đồ. Khung trả lời bốn câu Giới thiệu biểu đồ Nêu điểm cao nhất Nêu điểm thấp nhất Kết luận xu hướng Luyện với nhiều dạng hình Áp dụng cùng một khung cho mọi dạng hình giúp bạn không bị bất ngờ trong phòng thi.",
+   "words": 64,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Khung trả lời bốn câu",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Luyện với nhiều dạng hình",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Chọn ý chính, nối bằng liên từ và kiểm tra ngữ pháp để giữ trọn điểm Form.</p><h2>Tìm ý chính</h2><p>Đọc đoạn văn và gạch chân câu chủ đề cùng hai ý hỗ trợ quan trọng nhất.</p><h2>Viết một câu duy nhất</h2><p>Nối các ý bằng and, while, which để tạo một câu dài 25–50 từ, kết thúc bằng một dấu chấm.</p>",
+   "text": "Chọn ý chính, nối bằng liên từ và kiểm tra ngữ pháp để giữ trọn điểm Form. Tìm ý chính Đọc đoạn văn và gạch chân câu chủ đề cùng hai ý hỗ trợ quan trọng nhất. Viết một câu duy nhất Nối các ý bằng and, while, which để tạo một câu dài 25–50 từ, kết thúc bằng một dấu chấm.",
+   "words": 62,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Tìm ý chính",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Viết một câu duy nhất",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Nắm các cụm từ đi kèm thường gặp để chọn đáp án nhanh và chính xác hơn.</p><h2>Vì sao collocation quan trọng</h2><p>Nhiều đáp án đều đúng nghĩa nhưng chỉ một từ đi kèm tự nhiên với từ đứng trước hoặc sau chỗ trống.</p><h2>Cách học mỗi ngày</h2><ul><li><p>Ghi lại cụm từ gặp trong đề</p></li><li><p>Ôn bằng thẻ ghi nhớ</p></li><li><p>Đặt câu với mỗi cụm mới</p></li></ul>",
+   "text": "Nắm các cụm từ đi kèm thường gặp để chọn đáp án nhanh và chính xác hơn. Vì sao collocation quan trọng Nhiều đáp án đều đúng nghĩa nhưng chỉ một từ đi kèm tự nhiên với từ đứng trước hoặc sau chỗ trống. Cách học mỗi ngày Ghi lại cụm từ gặp trong đề Ôn bằng thẻ ghi nhớ Đặt câu với mỗi cụm mới",
+   "words": 66,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Vì sao collocation quan trọng",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Cách học mỗi ngày",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Dạng bài nhiều điểm nhất phần Listening, cải thiện rõ rệt chỉ với 15 phút luyện mỗi ngày.</p><h2>Nghe theo cụm</h2><p>Ghi chữ cái đầu của mỗi từ khi nghe, sau đó viết lại câu hoàn chỉnh.</p><h2>Kiểm tra chính tả</h2><p>Mỗi từ đúng được một điểm, nên lỗi chính tả hay thiếu số nhiều đều làm mất điểm.</p>",
+   "text": "Dạng bài nhiều điểm nhất phần Listening, cải thiện rõ rệt chỉ với 15 phút luyện mỗi ngày. Nghe theo cụm Ghi chữ cái đầu của mỗi từ khi nghe, sau đó viết lại câu hoàn chỉnh. Kiểm tra chính tả Mỗi từ đúng được một điểm, nên lỗi chính tả hay thiếu số nhiều đều làm mất điểm.",
+   "words": 59,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Nghe theo cụm",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Kiểm tra chính tả",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Dùng con trỏ đi theo lời đọc để không bỏ sót từ bị thay đổi.</p><h2>Đi theo lời đọc bằng con trỏ</h2><p>Di chuyển con trỏ theo từng từ giúp mắt và tai đồng bộ.</p><h2>Chỉ chọn khi chắc chắn</h2><p>Mỗi lựa chọn sai bị trừ một điểm, vì vậy đừng đánh dấu khi còn phân vân.</p>",
+   "text": "Dùng con trỏ đi theo lời đọc để không bỏ sót từ bị thay đổi. Đi theo lời đọc bằng con trỏ Di chuyển con trỏ theo từng từ giúp mắt và tai đồng bộ. Chỉ chọn khi chắc chắn Mỗi lựa chọn sai bị trừ một điểm, vì vậy đừng đánh dấu khi còn phân vân.",
+   "words": 57,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Đi theo lời đọc bằng con trỏ",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Chỉ chọn khi chắc chắn",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Nhận diện câu chủ đề và đại từ thay thế để sắp xếp đoạn văn đúng thứ tự.</p><h2>Tìm câu mở đầu</h2><p>Câu mở đầu thường giới thiệu chủ đề và không chứa đại từ thay thế như this, they, these.</p><h2>Ghép theo cặp</h2><p>Tìm các cặp câu chắc chắn đi liền nhau trước, rồi ghép thành thứ tự hoàn chỉnh.</p>",
+   "text": "Nhận diện câu chủ đề và đại từ thay thế để sắp xếp đoạn văn đúng thứ tự. Tìm câu mở đầu Câu mở đầu thường giới thiệu chủ đề và không chứa đại từ thay thế như this, they, these. Ghép theo cặp Tìm các cặp câu chắc chắn đi liền nhau trước, rồi ghép thành thứ tự hoàn chỉnh.",
+   "words": 61,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Tìm câu mở đầu",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Ghép theo cặp",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Cách tra lệ phí, chọn địa điểm và đặt lịch thi PTE phù hợp với thời hạn nộp hồ sơ du học, làm việc hoặc định cư.</p><p>Nhiều học viên chỉ bắt đầu tìm hiểu lịch thi khi đã gần đến hạn nộp hồ sơ. Lúc đó, lịch trống ở thành phố mình có thể không còn, hoặc khoảng thời gian chờ kết quả không kịp với deadline. Bài viết này tóm tắt những thông tin cần kiểm tra trước khi đăng ký thi PTE tại Việt Nam.</p><h2>Lệ phí thi PTE được xác định thế nào?</h2><p>Lệ phí thi do <strong>Pearson</strong> công bố theo từng quốc gia và có thể thay đổi theo thời điểm. Mức phí áp dụng là mức hiển thị trên tài khoản của bạn tại thời điểm thanh toán, không phải mức trên các bài viết cũ.</p><ul><li><p>PTE Academic và PTE Core có thể có mức phí khác nhau.</p></li><li><p>Đăng ký sát ngày thi có thể bị tính thêm phí đăng ký muộn.</p></li><li><p>Đổi lịch hoặc huỷ lịch áp dụng chính sách hoàn phí theo số ngày còn lại trước buổi thi.</p></li></ul><blockquote><p>Luôn kiểm tra lệ phí và chính sách đổi/huỷ trên trang chính thức của Pearson PTE ngay trước khi thanh toán.</p><p>— Olivia Rhye, Product Designer</p></blockquote><p>Dolor enim eu tortor urna sed duis nulla. Aliquam vestibulum, nulla odio nisl vitae. In aliquet pellentesque aenean hac vestibulum turpis mi bibendum diam. Tempor integer aliquam in vitae malesuada fringilla.</p><p>Elit nisi in eleifend sed nisi. Pulvinar at orci, proin imperdiet commodo consectetur convallis risus. Sed condimentum enim dignissim adipiscing faucibus consequat, urna. Viverra purus et erat auctor aliquam. Risus, volutpat vulputate posuere purus sit congue convallis aliquet. Arcu id augue ut feugiat donec porttitor neque. Mauris, neque ultricies eu vestibulum, bibendum quam lorem id. Dolor lacus, eget nunc lectus in tellus, pharetra, porttitor.</p><p>Ipsum sit mattis nulla quam nulla. Gravida id gravida ac enim mauris id. Non pellentesque congue eget consectetur turpis. Sapien, dictum molestie sem tempor. Diam elit, orci, tincidunt aenean tempus. Quis velit eget ut tortor tellus. Sed vel, congue felis elit erat nam nibh orci.</p><h3>Địa điểm thi tại Việt Nam</h3><p>Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id.</p><p>Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie aliquet sodales id est ac volutpat.</p><h3>Các bước đăng ký thi</h3><p>Sagittis et eu at elementum, quis in. Proin praesent volutpat egestas sociis sit lorem nunc nunc sit. Eget diam curabitur mi ac. Auctor rutrum lacus malesuada massa ornare et. Vulputate consectetur ac ultrices at diam dui eget fringilla tincidunt. Arcu sit dignissim massa erat cursus vulputate gravida id. Sed quis auctor vulputate hac elementum gravida cursus dis.</p><ol><li><p>Lectus id duis vitae porttitor enim gravida morbi.</p></li><li><p>Eu turpis posuere semper feugiat volutpat elit, ultrices suspendisse. Auctor vel in vitae placerat.</p></li><li><p>Suspendisse maecenas ac donec scelerisque diam sed est duis purus.</p></li></ol><p>Lectus leo massa amet posuere. Malesuada mattis non convallis quisque. Libero sit et imperdiet bibendum quisque dictum vestibulum in non. Pretium ultricies tempor non est diam. Enim ut enim amet amet integer cursus. Sit ac commodo pretium sed etiam turpis suspendisse at.</p><p>Tristique odio senectus nam posuere ornare leo metus, ultricies. Blandit duis ultricies vulputate morbi feugiat cras placerat elit. Aliquam tellus lorem sed ac. Montes, sed mattis pellentesque suscipit accumsan. Cursus viverra aenean magna risus elementum faucibus molestie pellentesque. Arcu ultricies sed mauris vestibulum.</p><aside><h2>Tính lịch thi theo hạn nộp hồ sơ</h2><p>Morbi sed imperdiet in ipsum, adipiscing elit dui lectus. Tellus id scelerisque est ultricies ultricies. Duis est sit sed leo nisl, blandit elit sagittis. Quisque tristique consequat quam sed. Nisl at scelerisque amet nulla purus habitasse.</p><p>Nunc sed faucibus bibendum feugiat sed interdum. Ipsum egestas condimentum mi massa. In tincidunt pharetra consectetur sed duis facilisis metus. Etiam egestas in nec sed et. Quis lobortis at sit dictum eget nibh tortor commodo cursus.</p><p>Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum urna nisi aliquet erat dolor enim. Ornare id morbi eget ipsum. Aliquam senectus neque ut id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et, nunc tortor.</p></aside>",
+   "text": "Cách tra lệ phí, chọn địa điểm và đặt lịch thi PTE phù hợp với thời hạn nộp hồ sơ du học, làm việc hoặc định cư. Nhiều học viên chỉ bắt đầu tìm hiểu lịch thi khi đã gần đến hạn nộp hồ sơ. Lúc đó, lịch trống ở thành phố mình có thể không còn, hoặc khoảng thời gian chờ kết quả không kịp với deadline. Bài viết này tóm tắt những thông tin cần kiểm tra trước khi đăng ký thi PTE tại Việt Nam. Lệ phí thi PTE được xác định thế nào? Lệ phí thi do Pearson công bố theo từng quốc gia và có thể thay đổi theo thời điểm. Mức phí áp dụng là mức hiển thị trên tài khoản của bạn tại thời điểm thanh toán, không phải mức trên các bài viết cũ. PTE Academic và PTE Core có thể có mức phí khác nhau. Đăng ký sát ngày thi có thể bị tính thêm phí đăng ký muộn. Đổi lịch hoặc huỷ lịch áp dụng chính sách hoàn phí theo số ngày còn lại trước buổi thi. Luôn kiểm tra lệ phí và chính sách đổi/huỷ trên trang chính thức của Pearson PTE ngay trước khi thanh toán. — Olivia Rhye, Product Designer Dolor enim eu tortor urna sed duis nulla. Aliquam vestibulum, nulla odio nisl vitae. In aliquet pellentesque aenean hac vestibulum turpis mi bibendum diam. Tempor integer aliquam in vitae malesuada fringilla. Elit nisi in eleifend sed nisi. Pulvinar at orci, proin imperdiet commodo consectetur convallis risus. Sed condimentum enim dignissim adipiscing faucibus consequat, urna. Viverra purus et erat auctor aliquam. Risus, volutpat vulputate posuere purus sit congue convallis aliquet. Arcu id augue ut feugiat donec porttitor neque. Mauris, neque ultricies eu vestibulum, bibendum quam lorem id. Dolor lacus, eget nunc lectus in tellus, pharetra, porttitor. Ipsum sit mattis nulla quam nulla. Gravida id gravida ac enim mauris id. Non pellentesque congue eget consectetur turpis. Sapien, dictum molestie sem tempor. Diam elit, orci, tincidunt aenean tempus. Quis velit eget ut tortor tellus. Sed vel, congue felis elit erat nam nibh orci. Địa điểm thi tại Việt Nam Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id. Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie aliquet sodales id est ac volutpat. Các bước đăng ký thi Sagittis et eu at elementum, quis in. Proin praesent volutpat egestas sociis sit lorem nunc nunc sit. Eget diam curabitur mi ac. Auctor rutrum lacus malesuada massa ornare et. Vulputate consectetur ac ultrices at diam dui eget fringilla tincidunt. Arcu sit dignissim massa erat cursus vulputate gravida id. Sed quis auctor vulputate hac elementum gravida cursus dis. Lectus id duis vitae porttitor enim gravida morbi. Eu turpis posuere semper feugiat volutpat elit, ultrices suspendisse. Auctor vel in vitae placerat. Suspendisse maecenas ac donec scelerisque diam sed est duis purus. Lectus leo massa amet posuere. Malesuada mattis non convallis quisque. Libero sit et imperdiet bibendum quisque dictum vestibulum in non. Pretium ultricies tempor non est diam. Enim ut enim amet amet integer cursus. Sit ac commodo pretium sed etiam turpis suspendisse at. Tristique odio senectus nam posuere ornare leo metus, ultricies. Blandit duis ultricies vulputate morbi feugiat cras placerat elit. Aliquam tellus lorem sed ac. Montes, sed mattis pellentesque suscipit accumsan. Cursus viverra aenean magna risus elementum faucibus molestie pellentesque. Arcu ultricies sed mauris vestibulum. Tính lịch thi theo hạn nộp hồ sơ Morbi sed imperdiet in ipsum, adipiscing elit dui lectus. Tellus id scelerisque est ultricies ultricies. Duis est sit sed leo nisl, blandit elit sagittis. Quisque tristique consequat quam sed. Nisl at scelerisque amet nulla purus habitasse. Nunc sed faucibus bibendum feugiat sed interdum. Ipsum egestas condimentum mi massa. In tincidunt pharetra consectetur sed duis facilisis metus. Etiam egestas in nec sed et. Quis lobortis at sit dictum eget nibh tortor commodo cursus. Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum urna nisi aliquet erat dolor enim. Ornare id morbi eget ipsum. Aliquam senectus neque ut id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et, nunc tortor.",
+   "words": 749,
+   "minutes": 4,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Lệ phí thi PTE được xác định thế nào?",
+     "number": "01"
+    },
+    {
+     "level": 3,
+     "text": "Địa điểm thi tại Việt Nam",
+     "number": "01.1"
+    },
+    {
+     "level": 3,
+     "text": "Các bước đăng ký thi",
+     "number": "01.2"
+    },
+    {
+     "level": 2,
+     "text": "Tính lịch thi theo hạn nộp hồ sơ",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Chứng chỉ tiếng Anh PTE Academic (Pearson Test of English Academic) được chấp nhận cho hầu hết các loại visa Úc, từ du học đến định cư tay nghề.</p><h2>Visa du học và sau đại học</h2><p>Visa du học 500 và visa làm việc sau tốt nghiệp 485 đều chấp nhận điểm PTE Academic với mức yêu cầu khác nhau.</p><h2>Visa tay nghề</h2><p>Các diện 189, 190, 491 tính điểm tiếng Anh vào thang điểm định cư; điểm PTE càng cao, điểm hồ sơ càng cao.</p><h2>Visa lao động kỳ nghỉ 462</h2><p>Diện 462 yêu cầu trình độ tiếng Anh tối thiểu, PTE là lựa chọn nhanh nhờ kết quả trả về trong vài ngày.</p>",
+   "text": "Chứng chỉ tiếng Anh PTE Academic (Pearson Test of English Academic) được chấp nhận cho hầu hết các loại visa Úc, từ du học đến định cư tay nghề. Visa du học và sau đại học Visa du học 500 và visa làm việc sau tốt nghiệp 485 đều chấp nhận điểm PTE Academic với mức yêu cầu khác nhau. Visa tay nghề Các diện 189, 190, 491 tính điểm tiếng Anh vào thang điểm định cư; điểm PTE càng cao, điểm hồ sơ càng cao. Visa lao động kỳ nghỉ 462 Diện 462 yêu cầu trình độ tiếng Anh tối thiểu, PTE là lựa chọn nhanh nhờ kết quả trả về trong vài ngày.",
+   "words": 115,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Visa du học và sau đại học",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Visa tay nghề",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Visa lao động kỳ nghỉ 462",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Canada chính thức chấp nhận PTE Core cho hồ sơ định cư. Điều này mở thêm lựa chọn cho người cần chứng chỉ nhanh và linh hoạt.</p><h2>PTE Core là gì</h2><p>PTE Core là bài thi tiếng Anh tổng quát của Pearson, được IRCC chấp nhận cho các chương trình định cư kinh tế.</p><h2>Lợi thế so với các bài thi khác</h2><ul><li><p>Thi hoàn toàn trên máy</p></li><li><p>Kết quả thường có trong 2 ngày</p></li><li><p>Lịch thi dày, dễ chọn ngày phù hợp</p></li></ul><h2>Lưu ý khi chuẩn bị</h2><p>PTE Core khác PTE Academic về nội dung, nên cần luyện đúng dạng bài của PTE Core.</p>",
+   "text": "Canada chính thức chấp nhận PTE Core cho hồ sơ định cư. Điều này mở thêm lựa chọn cho người cần chứng chỉ nhanh và linh hoạt. PTE Core là gì PTE Core là bài thi tiếng Anh tổng quát của Pearson, được IRCC chấp nhận cho các chương trình định cư kinh tế. Lợi thế so với các bài thi khác Thi hoàn toàn trên máy Kết quả thường có trong 2 ngày Lịch thi dày, dễ chọn ngày phù hợp Lưu ý khi chuẩn bị PTE Core khác PTE Academic về nội dung, nên cần luyện đúng dạng bài của PTE Core.",
+   "words": 104,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "PTE Core là gì",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Lợi thế so với các bài thi khác",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Lưu ý khi chuẩn bị",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Hai dạng bài Speaking mới và thời lượng bài thi được điều chỉnh từ tháng 8/2026.</p><h2>Hai dạng bài mới</h2><p>Summarize Group Discussion và Respond to a Situation được bổ sung vào phần Speaking.</p><h2>Thời lượng bài thi</h2><p>Tổng thời gian thi vẫn khoảng 2 giờ, nhưng phân bổ giữa các phần thay đổi nhẹ.</p><h2>Học viên cần làm gì</h2><p>Ôn thêm hai dạng bài mới và luyện đề theo cấu trúc cập nhật trước khi thi.</p>",
+   "text": "Hai dạng bài Speaking mới và thời lượng bài thi được điều chỉnh từ tháng 8/2026. Hai dạng bài mới Summarize Group Discussion và Respond to a Situation được bổ sung vào phần Speaking. Thời lượng bài thi Tổng thời gian thi vẫn khoảng 2 giờ, nhưng phân bổ giữa các phần thay đổi nhẹ. Học viên cần làm gì Ôn thêm hai dạng bài mới và luyện đề theo cấu trúc cập nhật trước khi thi.",
+   "words": 77,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Hai dạng bài mới",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Thời lượng bài thi",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Học viên cần làm gì",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Tổng hợp các ngày thi còn chỗ và cách đặt lịch sớm để chủ động thời gian ôn luyện.</p><h2>Các địa điểm thi</h2><p>Pearson tổ chức thi thường xuyên tại Hà Nội, Đà Nẵng và TP.HCM, mỗi tuần nhiều ca.</p><h2>Đặt lịch sớm</h2><p>Các tháng cao điểm hồ sơ thường kín lịch trước 2–3 tuần, nên đặt chỗ ngay khi chốt ngày thi.</p>",
+   "text": "Tổng hợp các ngày thi còn chỗ và cách đặt lịch sớm để chủ động thời gian ôn luyện. Các địa điểm thi Pearson tổ chức thi thường xuyên tại Hà Nội, Đà Nẵng và TP.HCM, mỗi tuần nhiều ca. Đặt lịch sớm Các tháng cao điểm hồ sơ thường kín lịch trước 2–3 tuần, nên đặt chỗ ngay khi chốt ngày thi.",
+   "words": 63,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Các địa điểm thi",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Đặt lịch sớm",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Mức điểm PTE tối thiểu cho từng bậc học và những lưu ý khi nộp hồ sơ du học New Zealand.</p><h2>Mức điểm theo bậc học</h2><p>Bậc cử nhân thường yêu cầu PTE 50–58, bậc thạc sĩ từ 58 trở lên tuỳ trường.</p><h2>Lưu ý khi nộp hồ sơ</h2><p>Kiểm tra yêu cầu riêng của trường và ngành học vì một số ngành đòi hỏi điểm kỹ năng tối thiểu.</p>",
+   "text": "Mức điểm PTE tối thiểu cho từng bậc học và những lưu ý khi nộp hồ sơ du học New Zealand. Mức điểm theo bậc học Bậc cử nhân thường yêu cầu PTE 50–58, bậc thạc sĩ từ 58 trở lên tuỳ trường. Lưu ý khi nộp hồ sơ Kiểm tra yêu cầu riêng của trường và ngành học vì một số ngành đòi hỏi điểm kỹ năng tối thiểu.",
+   "words": 70,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Mức điểm theo bậc học",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Lưu ý khi nộp hồ sơ",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Kết quả PTE thường có sau 48 giờ; bạn có thể gửi điểm miễn phí cho nhiều trường và cơ quan di trú.</p><h2>Khi nào có kết quả</h2><p>Phần lớn thí sinh nhận email báo kết quả trong vòng 48 giờ sau khi thi.</p><h2>Gửi điểm cho trường</h2><p>Đăng nhập tài khoản Pearson, chọn Send scores và tìm tên trường hoặc cơ quan di trú cần gửi.</p>",
+   "text": "Kết quả PTE thường có sau 48 giờ; bạn có thể gửi điểm miễn phí cho nhiều trường và cơ quan di trú. Khi nào có kết quả Phần lớn thí sinh nhận email báo kết quả trong vòng 48 giờ sau khi thi. Gửi điểm cho trường Đăng nhập tài khoản Pearson, chọn Send scores và tìm tên trường hoặc cơ quan di trú cần gửi.",
+   "words": 67,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Khi nào có kết quả",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Gửi điểm cho trường",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Tổng quan các phần Speaking &amp; Writing, Reading, Listening và cách một dạng câu hỏi được tính điểm cho nhiều kỹ năng cùng lúc.</p><h2>Các phần thi</h2><p>Bài thi gồm ba phần: Speaking &amp; Writing, Reading và Listening. Nhiều dạng câu hỏi được tính điểm cho hơn một kỹ năng.</p><h2>Thời lượng</h2><p>Tổng thời gian thi khoảng 2 giờ, có thời gian nghỉ tuỳ chọn giữa các phần.</p><h2>Thang điểm</h2><p>Điểm được tính trên thang 10–90 cho điểm tổng và từng kỹ năng giao tiếp.</p>",
+   "text": "Tổng quan các phần Speaking & Writing, Reading, Listening và cách một dạng câu hỏi được tính điểm cho nhiều kỹ năng cùng lúc. Các phần thi Bài thi gồm ba phần: Speaking & Writing, Reading và Listening. Nhiều dạng câu hỏi được tính điểm cho hơn một kỹ năng. Thời lượng Tổng thời gian thi khoảng 2 giờ, có thời gian nghỉ tuỳ chọn giữa các phần. Thang điểm Điểm được tính trên thang 10–90 cho điểm tổng và từng kỹ năng giao tiếp.",
+   "words": 85,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Các phần thi",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Thời lượng",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Thang điểm",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Phần thi dài nhất (76–84 phút) đánh giá khả năng nói và viết qua 9 dạng bài.</p><h2>Các dạng bài Speaking</h2><ul><li><p>Read Aloud</p></li><li><p>Repeat Sentence</p></li><li><p>Describe Image</p></li><li><p>Re-tell Lecture</p></li><li><p>Answer Short Question</p></li></ul><h2>Các dạng bài Writing</h2><ul><li><p>Summarize Written Text</p></li><li><p>Write Essay</p></li></ul><h2>Phân bổ thời gian</h2><p>Speaking chạy theo đồng hồ từng câu; Writing có thời gian riêng cho mỗi bài viết.</p>",
+   "text": "Phần thi dài nhất (76–84 phút) đánh giá khả năng nói và viết qua 9 dạng bài. Các dạng bài Speaking Read Aloud Repeat Sentence Describe Image Re-tell Lecture Answer Short Question Các dạng bài Writing Summarize Written Text Write Essay Phân bổ thời gian Speaking chạy theo đồng hồ từng câu; Writing có thời gian riêng cho mỗi bài viết.",
+   "words": 61,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Các dạng bài Speaking",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Các dạng bài Writing",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "Phân bổ thời gian",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Phần Reading kéo dài 23–30 phút với đồng hồ chung cho cả phần, nên phân bổ thời gian là chìa khoá.</p><h2>Năm dạng bài</h2><ul><li><p>Reading &amp; Writing Fill in the Blanks</p></li><li><p>Multiple Choice, Multiple Answers</p></li><li><p>Re-order Paragraphs</p></li><li><p>Reading Fill in the Blanks</p></li><li><p>Multiple Choice, Single Answer</p></li></ul><h2>Phân bổ thời gian</h2><p>Dành nhiều thời gian hơn cho hai dạng Fill in the Blanks vì chúng chiếm phần lớn điểm Reading.</p>",
+   "text": "Phần Reading kéo dài 23–30 phút với đồng hồ chung cho cả phần, nên phân bổ thời gian là chìa khoá. Năm dạng bài Reading & Writing Fill in the Blanks Multiple Choice, Multiple Answers Re-order Paragraphs Reading Fill in the Blanks Multiple Choice, Single Answer Phân bổ thời gian Dành nhiều thời gian hơn cho hai dạng Fill in the Blanks vì chúng chiếm phần lớn điểm Reading.",
+   "words": 69,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Năm dạng bài",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Phân bổ thời gian",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Phần Listening (31–39 phút) dùng bản ghi âm thật; ghi chú đúng cách giúp bạn không bỏ sót ý.</p><h2>Tám dạng bài</h2><p>Từ Summarize Spoken Text đến Write From Dictation, mỗi bản ghi chỉ được nghe một lần.</p><h2>Mẹo ghi chú</h2><p>Ghi từ khoá và ký hiệu thay vì cả câu, để còn thời gian nghe ý tiếp theo.</p>",
+   "text": "Phần Listening (31–39 phút) dùng bản ghi âm thật; ghi chú đúng cách giúp bạn không bỏ sót ý. Tám dạng bài Từ Summarize Spoken Text đến Write From Dictation, mỗi bản ghi chỉ được nghe một lần. Mẹo ghi chú Ghi từ khoá và ký hiệu thay vì cả câu, để còn thời gian nghe ý tiếp theo.",
+   "words": 59,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Tám dạng bài",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Mẹo ghi chú",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Hiểu cách máy chấm tính điểm Content, Form và Oral Fluency để ôn luyện đúng trọng tâm.</p><h2>Chấm chéo kỹ năng</h2><p>Một câu trả lời có thể đóng góp điểm cho hai kỹ năng, ví dụ Repeat Sentence tính cho cả Speaking và Listening.</p><h2>Ba tiêu chí chính</h2><ul><li><p>Content: nội dung đúng và đủ</p></li><li><p>Form: đúng hình thức, độ dài</p></li><li><p>Phát âm và độ trôi chảy cho phần nói</p></li></ul>",
+   "text": "Hiểu cách máy chấm tính điểm Content, Form và Oral Fluency để ôn luyện đúng trọng tâm. Chấm chéo kỹ năng Một câu trả lời có thể đóng góp điểm cho hai kỹ năng, ví dụ Repeat Sentence tính cho cả Speaking và Listening. Ba tiêu chí chính Content: nội dung đúng và đủ Form: đúng hình thức, độ dài Phát âm và độ trôi chảy cho phần nói",
+   "words": 69,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Chấm chéo kỹ năng",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "Ba tiêu chí chính",
+     "number": "02"
+    }
+   ]
+  },
+  {
+   "input": "<p>Ba bài thi PTE phục vụ những mục đích khác nhau; chọn đúng bài thi giúp bạn tiết kiệm thời gian và chi phí.</p><h2>PTE Academic</h2><p>Dành cho du học và hầu hết các loại visa Úc, New Zealand.</p><h2>PTE Core</h2><p>Dành cho hồ sơ định cư và làm việc tại Canada.</p><h2>PTE UKVI</h2><p>Dành cho các loại visa Vương quốc Anh có yêu cầu bài thi được Home Office công nhận.</p>",
+   "text": "Ba bài thi PTE phục vụ những mục đích khác nhau; chọn đúng bài thi giúp bạn tiết kiệm thời gian và chi phí. PTE Academic Dành cho du học và hầu hết các loại visa Úc, New Zealand. PTE Core Dành cho hồ sơ định cư và làm việc tại Canada. PTE UKVI Dành cho các loại visa Vương quốc Anh có yêu cầu bài thi được Home Office công nhận.",
+   "words": 72,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "PTE Academic",
+     "number": "01"
+    },
+    {
+     "level": 2,
+     "text": "PTE Core",
+     "number": "02"
+    },
+    {
+     "level": 2,
+     "text": "PTE UKVI",
+     "number": "03"
+    }
+   ]
+  },
+  {
+   "input": "<p>Hi there</p>",
+   "text": "Hi there",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>after</p>",
+   "text": "after",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>click</p>",
+   "text": "click",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>styled p</p>",
+   "text": "styled p",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>svg gone</p>",
+   "text": "svg gone",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "x",
+   "text": "x",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>style tag</p>",
+   "text": "style tag",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>no js</p>",
+   "text": "no js",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "b",
+   "text": "b",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>body</p>",
+   "text": "body",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>a</p><p>b</p>",
+   "text": "a b",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "alert(1)]]&gt;<p>cdata</p>",
+   "text": "alert(1)]]>cdata",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>doctype</p>",
+   "text": "doctype",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>js link</a>",
+   "text": "js link",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>mixed case</a>",
+   "text": "mixed case",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>leading space</a>",
+   "text": "leading space",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>tab entity</a>",
+   "text": "tab entity",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>cr entity</a>",
+   "text": "cr entity",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>comment</a>",
+   "text": "comment",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>data</a>",
+   "text": "data",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>vb</a>",
+   "text": "vb",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>protocol relative</a>",
+   "text": "protocol relative",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a>backslashes</a>",
+   "text": "backslashes",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href=\"https://timpte.vn/khoa-hoc\" target=\"_blank\" rel=\"noopener noreferrer\">blank</a>",
+   "text": "blank",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href=\"https://timpte.vn\">upper blank</a>",
+   "text": "upper blank",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href=\"/khoa-hoc\">relative</a>",
+   "text": "relative",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href=\"#muc-1\">anchor</a><a href=\"?q=1\">query</a>",
+   "text": "anchorquery",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href=\"mailto:hello@timpte.vn\">mail</a> <a href=\"tel:+84901234567\">tel</a> <a>ftp</a>",
+   "text": "mail tel ftp",
+   "words": 3,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href>no href</a> <a>bare href</a> <a>empty href</a>",
+   "text": "no href bare href empty href",
+   "words": 6,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href=\"https://a.example/?a=1&amp;b=&quot;2&quot;\">quotes</a>",
+   "text": "quotes",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href=\"https://a.example/&lt;b&gt;\">angle</a>",
+   "text": "angle",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<a href>named</a>",
+   "text": "named",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<figure><iframe src=\"https://www.youtube.com/embed/dQw4w9WgXcQ\" title=\"YouTube\" allowfullscreen></iframe></figure>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"https://youtube.com/embed/abc\" allowfullscreen=\"true\"></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"https://www.youtube-nocookie.com/embed/abc\"></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"https://evil.example@www.youtube.com/embed/x\"></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"https://WWW.YOUTUBE.COM:443/embed/x\"></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"HTTPS://www.youtube.com/embed/x\"></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"https:/\\www.youtube.com/embed/x\"></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe></iframe>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"https://www.youtube.com/embed/x\">fallback &lt;b&gt;bold&lt;/b&gt; &amp;amp; more</iframe>",
+   "text": "fallback <b>bold</b> &amp; more",
+   "words": 4,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<iframe src=\"https://www.youtube.com/embed/x\">&lt;script&gt;alert(1)&lt;/script&gt;</iframe>",
+   "text": "<script>alert(1)</script>",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<video src=\"https://cdn.example/clip.mp4\" controls>fallback</video>",
+   "text": "fallback",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<video src=\"/api/v1/media/0b6f.mp4\" controls></video>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<video src=\"https://cdn.example/clip.MP4?x=1#t=2\" controls></video>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<video src=\"https://cdn.example/a.mp4\" controls><strong>in video</strong></video>",
+   "text": "in video",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:#958DF1\">hex</span>",
+   "text": "hex",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:rgb(149, 141, 241)\">rgb</span>",
+   "text": "rgb",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"background-color:rgba(1,2,3,0.5);color:#abc\">rgba</span>",
+   "text": "rgba",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span>named colour</span>",
+   "text": "named colour",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:#000\">size dropped</span>",
+   "text": "size dropped",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span>unknown word</span>",
+   "text": "unknown word",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span>upper prop</span>",
+   "text": "upper prop",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:#fff !important\">important</span>",
+   "text": "important",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:#fff !important\">important 2</span>",
+   "text": "important 2",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:#fff\">comment</span>",
+   "text": "comment",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span>url</span>",
+   "text": "url",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"background-color:#ffff00\">expression</span>",
+   "text": "expression",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span>unclosed</span>",
+   "text": "unclosed",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span>empty style</span><span>plain</span>",
+   "text": "empty styleplain",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:#fff;background-color:#000\">double semicolons</span>",
+   "text": "double semicolons",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<span style=\"color:#123456\">span attrs</span>",
+   "text": "span attrs",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p><span style=\"color:#e03e2d\"><strong>bold red</strong></span></p>",
+   "text": "bold red",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<h2>Title one</h2><h3>Sub four</h3>FiveSix",
+   "text": "Title one Sub four FiveSix",
+   "words": 5,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Title one",
+     "number": "01"
+    },
+    {
+     "level": 3,
+     "text": "Sub four",
+     "number": "01.1"
+    }
+   ]
+  },
+  {
+   "input": "<strong>bold</strong> <em>italic</em> under strike code",
+   "text": "bold italic under strike code",
+   "words": 5,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<h2>Heading <em>two</em></h2><h3>Three</h3>",
+   "text": "Heading two Three",
+   "words": 3,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Heading two",
+     "number": "01"
+    },
+    {
+     "level": 3,
+     "text": "Three",
+     "number": "01.1"
+    }
+   ]
+  },
+  {
+   "input": "<ul><li><p>one</p></li><li><p>two</p></li></ul><ol><li>first</li></ol>",
+   "text": "one two first",
+   "words": 3,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<blockquote><p>quote</p></blockquote><aside><h2>Mẹo</h2><p>aside</p></aside>",
+   "text": "quote Mẹo aside",
+   "words": 3,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Mẹo",
+     "number": "01"
+    }
+   ]
+  },
+  {
+   "input": "<p>nested blocks</p>",
+   "text": "nested blocks",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>line<br />break<br />again<br />x</p>",
+   "text": "line break again x",
+   "words": 4,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>after hr</p>",
+   "text": "after hr",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<table><colgroup><col /><col /></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>H</p></th><th colspan=\"2\" rowspan=\"1\"><p>I</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>a</p></td><td rowspan=\"3\"><p>b</p></td></tr></tbody></table>",
+   "text": "H I a b",
+   "words": 4,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<table><thead><tr><th>H</th></tr></thead><tbody><tr><td>c</td></tr></tbody></table>",
+   "text": "H c",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<table><tr><td>no tbody</td></tr></table>",
+   "text": "no tbody",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>a &amp; b &lt; c &gt; d \"e\" 'f'  g © 😀 &amp;unknown;</p>",
+   "text": "a & b < c > d \"e\" 'f' g © 😀 &unknown;",
+   "words": 13,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>Tiếng Việt có dấu: Đường đến 79+ PTE — “ngoặc kép”</p>",
+   "text": "Tiếng Việt có dấu: Đường đến 79+ PTE — “ngoặc kép”",
+   "words": 11,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>x</p>yz<p></p>",
+   "text": "x yz",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p><strong>a<em>b</em></strong>c</p>",
+   "text": "abc",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>unclosed <strong>bold</strong></p>",
+   "text": "unclosed bold",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>one</p><p>two</p>",
+   "text": "one two",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<ul><li>a</li><li>b</li></ul>",
+   "text": "a b",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p></p>stray end<p>x</p>",
+   "text": "stray endx",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<figure>cap</figure>",
+   "text": "cap",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>  spaced  </p>",
+   "text": "spaced",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>new lines</p>",
+   "text": "new lines",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "plain text only",
+   "text": "plain text only",
+   "words": 3,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "a &lt; b and c &gt; d",
+   "text": "a < b and c > d",
+   "words": 7,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p> </p>",
+   "text": "",
+   "words": 0,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>UPPER</p><strong>S</strong>",
+   "text": "UPPER S",
+   "words": 2,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<p>attrs on p</p>",
+   "text": "attrs on p",
+   "words": 3,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "sd",
+   "text": "sd",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "lb",
+   "text": "lb",
+   "words": 1,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<h2>A &amp; B</h2><p>x&#65;&#x42;&apos;y&NBSP;z &bogus; &#xZZ;</p>",
+   "text": "A & B xAB'y z &bogus; &#xZZ;",
+   "words": 7,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "A & B",
+     "number": "01"
+    }
+   ]
+  },
+  {
+   "input": "<p>a</p>\t<li>b</li><td>c</td>d<br>e",
+   "text": "a b c d e",
+   "words": 5,
+   "minutes": 1,
+   "outline": []
+  },
+  {
+   "input": "<h2></h2><h3>  </h3><h3>x</h3><h2>y</h2><h3>z</h3><h3>w</h3>",
+   "text": "x y z w",
+   "words": 4,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 3,
+     "text": "x",
+     "number": "00.1"
+    },
+    {
+     "level": 2,
+     "text": "y",
+     "number": "01"
+    },
+    {
+     "level": 3,
+     "text": "z",
+     "number": "01.1"
+    },
+    {
+     "level": 3,
+     "text": "w",
+     "number": "01.2"
+    }
+   ]
+  },
+  {
+   "input": "<H2 class=\"x\">Upper</H2><h3>t<h2>nested</h2></h3>",
+   "text": "Upper tnested",
+   "words": 2,
+   "minutes": 1,
+   "outline": [
+    {
+     "level": 2,
+     "text": "Upper",
+     "number": "01"
+    },
+    {
+     "level": 3,
+     "text": "tnested",
+     "number": "01.1"
+    }
+   ]
+  }
+ ],
+ "urls": [
+  {
+   "input": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+   "youtubeId": "dQw4w9WgXcQ",
+   "videoFile": false,
+   "coverVideo": true
+  },
+  {
+   "input": "https://youtube.com/watch?feature=x&v=dQw4w9WgXcQ",
+   "youtubeId": "dQw4w9WgXcQ",
+   "videoFile": false,
+   "coverVideo": true
+  },
+  {
+   "input": "https://youtu.be/dQw4w9WgXcQ",
+   "youtubeId": "dQw4w9WgXcQ",
+   "videoFile": false,
+   "coverVideo": true
+  },
+  {
+   "input": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+   "youtubeId": "dQw4w9WgXcQ",
+   "videoFile": false,
+   "coverVideo": true
+  },
+  {
+   "input": "https://www.youtube.com/shorts/dQw4w9WgXcQ",
+   "youtubeId": "dQw4w9WgXcQ",
+   "videoFile": false,
+   "coverVideo": true
+  },
+  {
+   "input": "https://www.youtube.com/watch?v=short",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "https://vimeo.com/123",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "https://cdn.example/a.mp4",
+   "youtubeId": null,
+   "videoFile": true,
+   "coverVideo": true
+  },
+  {
+   "input": "http://cdn.example/a.mp4?x=1",
+   "youtubeId": null,
+   "videoFile": true,
+   "coverVideo": true
+  },
+  {
+   "input": "https://cdn.example/a.MP4#t",
+   "youtubeId": null,
+   "videoFile": true,
+   "coverVideo": true
+  },
+  {
+   "input": "https://cdn.example/a.mp4x",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "/api/v1/media/abc.mp4",
+   "youtubeId": null,
+   "videoFile": true,
+   "coverVideo": true
+  },
+  {
+   "input": "/api/v1/media/a/b.mp4",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "/uploads/a.mp4",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "ftp://x/a.mp4",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "https://cdn.example/a b.mp4",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "https://cdn.example/a.mp4\n",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  },
+  {
+   "input": "youtube.com/embed/dQw4w9WgXcQ",
+   "youtubeId": "dQw4w9WgXcQ",
+   "videoFile": false,
+   "coverVideo": true
+  },
+  {
+   "input": "https://www.youtube.com/watch?\nv=dQw4w9WgXcQ",
+   "youtubeId": null,
+   "videoFile": false,
+   "coverVideo": false
+  }
+ ]
+}
